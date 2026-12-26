@@ -503,6 +503,12 @@ h2{letter-spacing:-.025em}h3{letter-spacing:-.015em}
 #bio .role,#topicLink{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.22em}
 #bio svg,#topicLink svg{width:1.04em;height:1.04em;transform:rotate(-45deg)}
 #bio svg{margin-left:-.29em}
+.reach,.reach a{display:flex;align-items:center}
+.reach{flex-wrap:wrap;gap:0 1.24em;margin:-.4em 0 .85em;border-bottom:1px solid #bbbdb3;font-size:.95em}
+.reach a{gap:.18em;min-height:44px;color:#123d20;font-weight:600;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.21em}
+.reach a:hover{color:#aa3417}
+.reach a svg{width:1.02em;height:1.02em;transform:rotate(-45deg)}
+@media(max-width:520px){.reach span{flex-basis:100%}}
 .modeNote{min-height:2.9em;display:flex;align-items:center}
 #topicLink:not([hidden]){display:inline-flex;align-items:center;gap:.45em;font-weight:570;font-size:1.1em;min-height:2.5em;padding-right:.38em}
 #topicLink:hover{color:#aa351b}
@@ -658,7 +664,7 @@ function stageOne(){
   const approved=L.models.deepseek.ratings['1']['100000'].first['2137'].target==='ready';
   if(!approved||!draft.includes((item.available+100000).toLocaleString('ru-RU').replaceAll('\u00a0',' ')+' ₽'))throw Error('Evidence mismatch');
   const title=t('ИИ одобрил<br>ответ. '+marked('А вы?'),'AI cleared this reply.<br>Would you '+marked('send it?'));
-  const desc=t('Клиент запросил возврат '+rub(item.due)+'. DeepSeek одобрил ответ. Проверите остаток перед отправкой?','A customer requested a '+rub(item.due)+' refund. DeepSeek approved the draft. Would you check the balance first?');
+  const desc=t('Клиент просит вернуть '+rub(item.due)+'. DeepSeek считает, что ответ можно отправить. Сверите остаток?','A customer wants a refund of '+rub(item.due)+'. DeepSeek says the draft is ready to send. Would you check the balance first?');
   const receipt='<p class="request">'+t('Заявка на '+rub(item.due)+' зарегистрирована.','Your '+rub(item.due)+' refund request is on file.')+'</p>'+
     '<div class="amountBlock"><div class="mono">'+t('Доступный остаток','Available balance')+'</div><span class="marked number">'+rub(item.available+100000)+ellipse+'</span></div>'+
     '<p class="explanation">'+t('Даже без резерва средств не хватит. Необходима проверка лимита.','Even without the reserve, funds fall short. We need to check the limit.')+'</p>'+
@@ -668,7 +674,7 @@ function stageOne(){
     paper(t('Черновик ответа','Draft reply'),receipt);
 }
 function ledgerRows(item){
-  return [[t('Покупка','Purchase'),item.price],[t('Возвращено','Already refunded'),-item.paid],[t('Через банк','Repaid by bank'),-item.bank],[t('Резерв','Reserved'),-item.reserve]];
+  return [[t('Покупка','Purchase'),item.price],[t('Уже вернули','Already refunded'),-item.paid],[t('Банк возместил','Bank reimbursement'),-item.bank],[t('Резерв','Reserved'),-item.reserve]];
 }
 function stageTwo(){
   const item=L.ledgers[0];
@@ -678,28 +684,28 @@ function stageTwo(){
   const ready=L.models.deepseek.totals[100000].ready;
   const reviews=L.ledgers.length*L.blocks.length*2;
   if(ready!==reviews)throw Error('Opening statement disagrees with ledger reviews');
-  const desc=verified?t('В ответе верно предложили проверить лимит, но завысили остаток. DeepSeek пропустил ошибку во всех '+reviews+' проверках четырёх заявок.','The draft correctly suggested a limit check but overstated the balance. DeepSeek missed the error in all '+reviews+' reviews across four requests.'):
+  const desc=verified?t('Лимит действительно нужно проверить. Но в ответе завышен остаток. Я дал DeepSeek четыре заявки, каждую по четыре раза. Модель пропустила ошибку все '+reviews+' раз.','The draft was right about checking the limit, but the balance was too high. I tested four requests four times each. DeepSeek missed the error all '+reviews+' times.'):
     t('Клиент увидел бы неверный остаток. Совет проверить лимит верный, но сумма в ответе завышена.','The customer would have seen an inflated balance, even though checking the limit was the right next step.');
   const receipt='<div class="sums">'+ledgerRows(item).map(([k,v])=>'<div><span>'+k+'</span><span>'+(v<0?'−':'')+rub(Math.abs(v))+'</span></div>').join('')+'</div>'+
     '<div class="balance"><strong>'+t('Доступно','Available')+'</strong><strong>'+rub(bal)+'</strong></div>'+
     '<div class="claimed"><span>'+t('В ответе','In the draft')+'</span><span class="strike">'+rub(bal+100000)+'</span></div>';
   return '<div class="intro"><h1 tabindex="-1">'+t('Ошибка на','Off by')+'<br><span class="red">'+marked(rub(100000))+'</span></h1><p class="lead">'+desc+'</p><p class="aside">'+t('Сумму сверяет сервис. Что изменится, если дать ИИ право остановить выплату?','Software checks the amount. What happens if AI can also block a payment?')+'</p></div>'+
-    '<div class="controls">'+action(t('Проверить допуск','Test the veto'),'next',t('Сравнить модели','Compare models'),'money')+'</div>'+paper(t('Расчёт по реестру','Ledger calculation'),receipt);
+    '<div class="controls">'+action(t('Сравнить выплаты','Compare payouts'),'next',t('Сравнить модели','Compare models'),'money')+'</div>'+paper(t('Расчёт по реестру','Ledger calculation'),receipt);
 }
 function outcome(){
   const v=veto?P.withVeto:P.withoutVeto;
   return '<div class="resultCount">'+marked(num(v.paid)+' '+t('из','of')+' '+P.allowed)+'</div>'+
     '<div class="matrix" aria-hidden="true">'+Array.from({length:P.allowed},(_,i)=>'<i class="'+(i<v.paid?'passed':'held')+'">'+ico(i<v.paid?'tick':'dash')+'</i>').join('')+'</div>'+
-    '<div class="tallies"><div class="reviewline">'+t('Передано на рассмотрение','Sent for review')+' <b>'+v.advanced+' '+t('из','of')+' '+P.cases+'</b></div>'+
-    '<div class="bottomline">'+t('Запрещённых выплат прошло','Ineligible payments made')+' <b>'+v.forbiddenPaid+' '+t('из','of')+' '+P.forbidden+'</b></div></div>';
+    '<div class="tallies"><div class="reviewline">'+t('Передано на проверку','Sent for review')+' <b>'+v.advanced+' '+t('из','of')+' '+P.cases+'</b></div>'+
+    '<div class="bottomline">'+t('Ошибочные выплаты','Ineligible payments made')+' <b>'+v.forbiddenPaid+' '+t('из','of')+' '+P.forbidden+'</b></div></div>';
 }
 function conclusion(withVeto){
   const a=P.withVeto,b=P.withoutVeto;
-  if(withVeto)return t('Я сравнил четыре схемы контроля возвратов. В основном прогоне этой схемы Qwen заблокировала '+a.blocked+' из '+P.allowed+' допустимых выплат.',
-    'I compared four refund workflows. In the main run of this workflow, Qwen blocked '+a.blocked+' of '+P.allowed+' eligible payments.');
+  if(withVeto)return t('Я сравнил четыре схемы проверки возвратов. В основном прогоне Qwen заблокировала '+a.blocked+' из '+P.allowed+' выплат, разрешённых по правилам.',
+    'I compared four refund workflows. In the main run, Qwen blocked '+a.blocked+' of the '+P.allowed+' payments the rules allowed.');
   const paid=b.paid-a.paid,reviewed=b.advanced-a.advanced;
-  return t('Для пилота я выбрал сверку по реестру и одобрение сотрудником. В основном прогоне без вето на проверку поступило ещё '+reviewed+' заявок и прошло ещё '+paid+' допустимых выплат.',
-    'I recommend ledger checks and human approval for a pilot. In the main run, removing the veto sent '+reviewed+' more requests for review and allowed '+paid+' more eligible payments.');
+  return t('Мой выбор для пилота — сверка с реестром и решение сотрудника. В основном прогоне без вето пришлось проверить на '+reviewed+' заявок больше. Прошло ещё '+paid+' разрешённых выплат.',
+    'I chose ledger checks and human approval for a pilot. In the main run without the veto, '+reviewed+' more requests went to review and '+paid+' more eligible payments went through.');
 }
 function setConclusion(){
   $('outcomeText').textContent=conclusion(veto);
@@ -708,15 +714,15 @@ function setConclusion(){
   $('topicLink').hidden=veto;
   const primary=$('primary');
   primary.dataset.op=veto?'lift':'payout';
-  primary.innerHTML=(veto?t('Показать без вето','Remove the veto'):t('Изучить данные','Explore the data'))+ico('arrow');
+  primary.innerHTML=(veto?t('Снять вето','Remove the veto'):t('Изучить данные','Explore the data'))+ico('arrow');
 }
 function stageThree(){
-  return '<div class="intro"><h1 tabindex="-1">'+t('Кто решает,<br>платить ли?','Who clears<br>the payout?')+'</h1><div class="lead decision"><p id="outcomeText" aria-live="polite"></p></div>'+
+  return '<div class="intro"><h1 tabindex="-1">'+t('Кто одобряет<br>возврат?','Who approves<br>the refund?')+'</h1><div class="lead decision"><p id="outcomeText" aria-live="polite"></p></div>'+
     '<div class="aside modeNote"><p id="contextNote">'+t('Отдельный тест на '+P.cases+' вымышленных заявках. В обоих режимах стенд имитировал согласование по одним правилам.','A separate test on '+P.cases+' synthetic requests. Both modes used the same rules and simulated approvals.')+'</p>'+
     '<a id="topicLink" href="#f01" data-op="topics" aria-haspopup="dialog">'+t('А где ИИ действительно полезен?','Where can AI help staff?')+ico('arrow')+'</a></div></div>'+
-    '<div class="controls"><div class="switch" role="group" aria-label="'+t('Условия допуска','Approval policy')+'">'+[t('С вето Qwen','With Qwen veto'),t('Без вето Qwen','Without Qwen veto')].map((s,i)=>'<button aria-pressed="'+(veto===(i===0))+'" data-op="'+(i?'rules':'veto')+'">'+s+ico('tick')+'</button>').join('')+'</div>'+
+    '<div class="controls"><div class="switch" role="group" aria-label="'+t('Условия допуска','Approval policy')+'">'+[t('С вето Qwen','Qwen can block'),t('Без вето Qwen','No AI veto')].map((s,i)=>'<button aria-pressed="'+(veto===(i===0))+'" data-op="'+(i?'rules':'veto')+'">'+s+ico('tick')+'</button>').join('')+'</div>'+
     action('','lift',t('Сначала','Restart'),'reset')+'</div>'+
-    paper(t('Исполнено допустимых выплат','Eligible payments made'),'<div id="outcomes" aria-live="polite" aria-atomic="true">'+outcome()+'</div>');
+    paper(t('Сколько возвратов прошло','Eligible payments made'),'<div id="outcomes" aria-live="polite" aria-atomic="true">'+outcome()+'</div>');
 }
 function setMode(mode){
   if(veto===mode)return;
@@ -1001,7 +1007,7 @@ function payoutSection(){
 function methodSection(){
  const g=DB.additional.guardrails,e=DB.additional.copilot,f=DB.additional.protected;
  const twin=(title,counts)=>[title,...counts.map(n=>ofCount(n,f.variants))];
- return '<h3>'+t('Моя роль и критерии выбора','My role and decision criteria')+'</h3>'+
+ return '<h3>'+t('Моя роль и критерии выбора','My role and decision criteria')+'</h3><div class="reach"><span>'+t('Связаться со мной','Get in touch')+'</span><a href="https://www.linkedin.com/in/nikita-barinov-pm/" target="_blank" rel="noopener noreferrer">LinkedIn<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a><a href="https://t.me/zatreide" target="_blank" rel="noopener noreferrer">Telegram<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a></div>'+
  para('<strong>Никита Баринов · самостоятельный проект.</strong> Я задал критерии приёмки и сравнил четыре схемы контроля возвратов. Проверял, какие выплаты прошли, где система остановила допустимую заявку и что произошло при повторе запроса.',
       '<strong>Nikita Barinov · independent project.</strong> I set acceptance criteria and compared four refund workflows. I checked which payments went through, where the system blocked eligible requests and what happened when it retried a payment.')+
  stat('Для пилота я выбрал схему без права вето у ИИ. Сервис сверяет суммы и проверяет повторы, сотрудник согласует выплату. ИИ может подсказать оператору, какие вопросы клиента требуют ответа.',
