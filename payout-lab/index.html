@@ -5,27 +5,39 @@
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#f8f6f0">
 <title>Проверка возвратов с ИИ · Никита Баринов</title>
-<meta name="author" content="Никита Баринов">
-<meta name="description" content="Я сравнил четыре схемы контроля возвратов на 60 вымышленных заявках. Сверьте ответ с реестром и проверьте, что изменит право ИИ остановить выплату.">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="ru_RU">
-<meta property="og:site_name" content="Проверка возвратов с ИИ">
-<meta property="og:title" content="Проверка возвратов с ИИ · Никита Баринов">
-<meta property="og:description" content="Я сравнил четыре схемы контроля возвратов на 60 вымышленных заявках. Сверьте ответ с реестром и проверьте, что изменит право ИИ остановить выплату.">
-<meta property="og:image" content="https://nik132barinov.github.io/payout-lab/payout-ru.png">
-<meta property="og:image:alt" content="Проверка возвратов с ИИ · Никита Баринов">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Проверка возвратов с ИИ · Никита Баринов">
-<meta name="twitter:description" content="Я сравнил четыре схемы контроля возвратов на 60 вымышленных заявках. Сверьте ответ с реестром и проверьте, что изменит право ИИ остановить выплату.">
-<meta name="twitter:image" content="https://nik132barinov.github.io/payout-lab/payout-ru.png">
-<meta name="twitter:image:alt" content="Проверка возвратов с ИИ · Никита Баринов">
 <link rel="canonical" href="https://nik132barinov.github.io/payout-lab/">
-<meta property="og:url" content="https://nik132barinov.github.io/payout-lab/">
 <link rel="alternate" hreflang="ru" href="https://nik132barinov.github.io/payout-lab/">
 <link rel="alternate" hreflang="en" href="https://nik132barinov.github.io/payout-lab/en.html">
 <link rel="alternate" hreflang="x-default" href="https://nik132barinov.github.io/payout-lab/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://nik132barinov.github.io/payout-lab/">
+<meta property="og:locale" content="ru_RU"><meta property="og:site_name" content="Никита Баринов">
+<meta property="og:title" content="Проверка возвратов с ИИ · Никита Баринов"><meta property="og:description" content="Я сравнил четыре схемы контроля возвратов на 60 вымышленных заявках. Сверьте ответ с реестром и проверьте, что изменит право ИИ остановить выплату.">
+<meta property="og:image" content="https://nik132barinov.github.io/payout-lab/payout-ru.png"><meta property="og:image:alt" content="Проверка возвратов с ИИ · Никита Баринов">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Проверка возвратов с ИИ · Никита Баринов">
+<meta name="twitter:description" content="Я сравнил четыре схемы контроля возвратов на 60 вымышленных заявках. Сверьте ответ с реестром и проверьте, что изменит право ИИ остановить выплату."><meta name="twitter:image" content="https://nik132barinov.github.io/payout-lab/payout-ru.png">
+<meta name="twitter:image:alt" content="Проверка возвратов с ИИ · Никита Баринов">
+<meta name="author" content="Никита Баринов">
+<meta name="description" content="Я сравнил четыре схемы контроля возвратов на 60 вымышленных заявках. Сверьте ответ с реестром и проверьте, что изменит право ИИ остановить выплату.">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23103722'/%3E%3Cpath fill='none' stroke='%23f8f6ef' stroke-width='5' d='M13 14h38v38l-7-5-6 5-6-5-6 5-6-5-7 5zM21 25h23M21 35h13'/%3E%3C/svg%3E">
 <style>/* Offline typefaces for Проверка возвратов с ИИ
 
@@ -676,17 +688,551 @@ header #all-projects {
 @media(max-width:335px){#space #next-project{font-size:12.5px}}
 
 
+</style>
+<meta name="portfolio-version" content="1.2.1"><style>/* Shared shortcuts for the approved, standalone case pages. */
+body header button#all-projects,
+body #space #next-project[data-portfolio]{
+  display:inline-flex;align-items:center;justify-content:center;gap:.32em;
+  background:transparent;border:0;padding:0;cursor:pointer;white-space:nowrap;
+  color:var(--green,#123e23);font:610 clamp(15px,1.18vw,19px)/1.2 Inter,Arial,sans-serif;
+  letter-spacing:-.025em;min-height:44px
+}
+body header button#all-projects svg,body #space #next-project[data-portfolio] svg{width:1.04em;height:1.04em;transform:none;flex:none}
+body header button#all-projects[aria-expanded=true] svg{transform:rotate(180deg)}
+body header button#all-projects:hover,body #space #contact-action:hover,body #space #next-project:hover{color:#a63617}
+body #space #next-project[data-portfolio]{display:flex;margin-top:.7em}
+body #space #next-project[data-portfolio] span{text-decoration:underline;text-underline-offset:.2em}
+body #space #contact-action{
+  min-height:44px;font:550 clamp(16px,1.3vw,20px)/1.3 Inter,Arial,sans-serif;letter-spacing:-.02em;
+  color:var(--green,#123e23);text-decoration:underline;text-underline-offset:.24em;white-space:nowrap
+}
+body #space footer [hidden]{display:none}
+body #space footer #author-credit{font-weight:510;text-align:left;white-space:nowrap}
+body #space header :is(#about,#open){white-space:nowrap;gap:.5em;display:inline-flex;align-items:center;min-height:44px}
+body #space header :is(#about,#open) span{display:inline}
+body #space header :is(#langs,.langs),.pf-homepage .tools nav{gap:0;align-items:center}
+body #space header :is(#langs,.langs) button,.pf-homepage .tools nav a{
+  display:inline-flex;margin:0;align-items:center;justify-content:center;min-width:42px;min-height:44px;
+}
+body #space header :is(#langs,.langs) button:last-child,.pf-homepage .tools nav a:last-child{margin-right:-8px}
+.pf-homepage header button#all-projects{margin:0;font-size:inherit}
+.pf-homepage article{scroll-margin-block-start:18px}
+.pf-homepage article:focus:not(:focus-visible){outline:none}
+.pf-homepage :is(header a,article,button):focus-visible,#space :is(#contact-action,#all-projects,#next-project):focus-visible{
+  outline:3px solid #b53a1a;outline-offset:3px;border-radius:4px
+}
+@media(min-width:761px) and (max-width:1100px){
+  body #space header :is(#open,#about){width:auto;font-size:15px}
+  body #space header :is(.toptools,.tools){gap:13px;font-size:15px}
+  body #space header :is(#langs,.langs){margin:0;padding-left:9px}
+  body #space header #all-projects{margin-right:20px}
+  body #space header #brand .longTitle{display:none}
+  body #space header #brand .shortTitle{display:inline}
+}
+@media(max-width:760px){
+  .pf-homepage header .pf-brand{display:none}
+  .pf-homepage header .tools{flex:1;font-size:15px;gap:12px}
+  .pf-homepage header button#all-projects{margin-right:auto;min-width:0}
+  .pf-homepage header{gap:0}
+  .pf-homepage header .brand b{margin-right:12px;padding-right:12px}
+  .pf-homepage header .tools nav{padding-left:6px;gap:0;font-size:14px}
+  body #space header{height:74px;grid-template-rows:35px 38px}
+  body #space header #brand{display:flex;align-items:center;min-height:34px;padding:4px 0 0}
+  body #space header button#all-projects{min-height:36px;font-size:clamp(13px,3.55vw,16px);align-self:center;padding:0 0 3px}
+  body #space header :is(#about,#open){width:auto;font:570 14px/1.2 Inter,Arial,sans-serif;letter-spacing:-.025em}
+  body #space header :is(#about,#open) svg{display:none}
+  body #space header :is(.toptools,.tools){gap:9px;font-size:14px}
+  body #space header :is(.langs,#langs){padding-left:4px;margin:0;font-size:14px}
+  body #space header :is(#langs,.langs) button,.pf-homepage header .tools nav a{min-width:38px}
+  body #space #contact-action{font-size:15px}
+  body #space #next-project[data-portfolio]{font-size:15px;margin:.45em auto 0}
+}
+@media(max-width:405px){
+  .pf-homepage header .brand b{padding-right:9px;margin-right:9px}
+  .pf-homepage header .tools{gap:8px;font-size:14px}
+  .pf-homepage header .reachLink svg{display:none}
+  .pf-homepage header .tools nav{font-size:13px}
+  body #space header :is(#about,#open){font-size:13.5px}
+  body #space header :is(.toptools,.tools){gap:8px}
+  body #space header :is(.langs,#langs){font-size:13px}
+}
+@media(max-width:365px){
+  .pf-homepage header .brand b{padding-right:7px;margin-right:7px;font-size:19px}
+  .pf-homepage header .tools{gap:5px;font-size:13px}
+  .pf-homepage header .tools nav, body #space header :is(.langs,#langs){padding-left:2px}
+  body #space header :is(.toptools,.tools){gap:6px}
+  body #space header :is(#langs,.langs) button,.pf-homepage header .tools nav a{min-width:34px}
+  body #space header button#all-projects{font-size:12.5px}
+  body #space header :is(#about,#open){font-size:13px}
+  body #space #contact-action{font-size:14px}
+}
+
+.pf-homepage .detail, .pf-homepage .channels a, .pf-homepage footer a {padding-right:.32em}
+
+#reader a:has(>svg){padding-inline-end:.34em}
+
+/* Keep shared overlays independent of the case-specific reader styles. */
+body:has(.pf-panel[open]) {overflow:hidden}
+dialog.pf-panel {
+  --pf-pad:clamp(15px,4.6vw,32px);
+  --pf-rule:#c9ccbf;
+  --pf-green:#123d20;
+  --pf-paper:#f8f6ef;
+  box-sizing:border-box;
+  margin:auto;
+  padding:0;
+  width:min(94vw,570px);
+  max-width:94vw;
+  height:fit-content;
+  max-height:calc(100vh - 26px);
+  max-height:calc(100dvh - 26px);
+  border:1px solid #b8bbae;
+  border-radius:14px;
+  overflow:hidden;
+  background:var(--pf-paper);
+  color:#101815;
+  font:400 16px/1.35 Inter,Arial,sans-serif;
+  letter-spacing:-.02em;
+  text-align:left;
+  box-shadow:0 20px 70px #11281a38;
+}
+dialog.pf-panel:not([open]) {display:none}
+dialog.pf-panel[open] {display:flex;flex-direction:column}
+dialog.pf-panel::backdrop {background:#16211970}
+dialog.pf-panel svg {
+  width:21px;height:21px;display:block;flex:none;
+  fill:none;stroke:currentColor;stroke-width:1.75;
+  stroke-linecap:round;stroke-linejoin:round;
+}
+.pf-panel .pf-head {
+  display:flex;align-items:center;justify-content:space-between;
+  flex:none;gap:12px;
+  margin-inline:var(--pf-pad);
+  padding-block:16px 13px;
+  border-bottom:1px solid #3c493c;
+}
+.pf-panel .pf-head h2 {
+  font:750 clamp(26px,6.6vw,35px)/1.12 'Playfair Display',Georgia,serif;
+  letter-spacing:-.04em;
+  margin:0;
+}
+.pf-panel .pf-close {
+  display:grid;place-items:center;
+  flex:none;width:44px;height:44px;
+  padding:0;border:0;border-radius:8px;
+  color:var(--pf-green);background:#e5e9dd;cursor:pointer;
+}
+.pf-panel .pf-close svg {width:25px;height:25px;stroke-width:1.5}
+.pf-panel .pf-close:hover {background:#d7e2cf}
+.pf-panel .pf-body {
+  min-height:0;
+  padding:4px var(--pf-pad) 11px;
+  overflow-y:auto;overscroll-behavior:contain;
+  scroll-padding:6px;
+}
+.pf-panel .pf-list,.pf-panel .pf-list li {list-style:none;padding:0;margin:0}
+.pf-panel .pf-list li+li,.pf-panel .pf-channel+.pf-channel {border-top:1px solid var(--pf-rule)}
+.pf-panel .pf-project {
+  display:grid;
+  grid-template-columns:1.5em minmax(0,1fr) auto;
+  align-items:center;
+  gap:12px;
+  margin:3px -9px;
+  padding:13px 9px;
+  color:inherit;
+  border-radius:7px;
+  text-decoration:none;
+  line-height:1.25;
+}
+.pf-panel .pf-project:hover,.pf-panel .pf-project:focus-visible {background:#edf0e7}
+.pf-panel .pf-project[aria-current=page] {background:#e1ead9;color:var(--pf-green)}
+.pf-panel .pf-number {
+  align-self:start;
+  font:700 19px/1.3 'Playfair Display',Georgia,serif;
+  color:#a23217;
+}
+.pf-panel .pf-title {
+  display:block;font:690 20px/1.24 Inter,Arial,sans-serif;letter-spacing:-.035em;
+}
+.pf-panel .pf-caption {
+  display:block;color:#434f44;
+  margin-top:4px;font-size:15px;line-height:1.3;
+}
+.pf-panel .pf-current {
+  display:flex;align-items:center;gap:5px;
+  font-size:13px;font-weight:650;white-space:nowrap;
+}
+.pf-panel .pf-current svg {width:18px;height:18px;stroke-width:2.4}
+.pf-panel .pf-project>svg {color:var(--pf-green)}
+.pf-panel .pf-project:hover .pf-title {text-decoration:underline;text-underline-offset:.18em}
+.pf-panel .pf-channel,.pf-panel .pf-home {
+  display:flex;align-items:center;min-height:44px;gap:9px;
+  font-size:16px;font-weight:600;
+  color:var(--pf-green);text-decoration:underline;
+  text-decoration-thickness:1px;text-underline-offset:.22em;
+}
+.pf-panel .pf-home {
+  border-top:1px solid #838a7e;
+  padding-block:16px 6px;
+  margin-top:3px;
+}
+.pf-panel .pf-home svg {transform:rotate(180deg);width:19px;height:19px}
+.pf-panel .pf-channel:hover,.pf-panel .pf-home:hover {color:#a23217}
+dialog#contact-panel {width:min(94vw,438px)}
+#contact-panel .pf-channel {
+  justify-content:space-between;min-height:68px;font-size:20px;padding-right:6px;
+}
+#contact-panel .pf-channel svg {transform:rotate(-45deg)}
+dialog.pf-panel :is(a,button):focus-visible {
+  outline:3px solid #ae371a;outline-offset:2px;border-radius:7px;
+}
+@media(max-width:500px),(max-height:620px){
+  .pf-panel .pf-head {padding-block:8px}
+  .pf-panel .pf-body {padding-block:3px 8px}
+  .pf-panel .pf-project {margin:3px -6px;padding:10px 6px;gap:7px;grid-template-columns:20px minmax(0,1fr) auto}
+  .pf-panel .pf-number {font-size:16px}
+  .pf-panel .pf-title {font-size:clamp(15px,4.3vw,18px)}
+  .pf-panel .pf-caption {font-size:clamp(13px,3.55vw,15px);margin-top:3px}
+  .pf-panel .pf-current span {display:none}
+  .pf-panel .pf-project svg {width:18px;height:18px}
+  .pf-panel .pf-home {padding-block:10px 4px;font-size:15px}
+  #contact-panel .pf-channel {min-height:59px;font-size:18px}
+}
+@media(max-height:570px) {
+  .pf-panel .pf-head {padding-block:5px}
+  .pf-panel .pf-project {padding-block:7px}
+}
+
+.pf-panel :is(.pf-title,.pf-caption) {text-wrap:balance}
 </style></head>
-<body>
+<body data-project="payout-lab">
 <div id="space">
-<header><div class="inline"><a class="nb" id="home" href="../" aria-label="Портфолио Никиты Баринова">NB</a><button id="brand" class="inline"><span class="word">Проверка возвратов с ИИ</span></button></div><a id="all-projects" href="../"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17M13 5l7 7-7 7"/></svg><span>Все проекты</span></a><div class="toptools"><button id="open" class="inline"></button><div id="langs"><button id="ru" lang="ru" aria-label="Русский">RU</button><span aria-hidden="true">/</span><button id="en" lang="en" aria-label="English">EN</button></div></div></header>
+<header><div class="inline"><a class="nb" id="home" href="../" aria-label="Портфолио Никиты Баринова">NB</a><button id="brand" class="inline"><span class="word">Проверка возвратов с ИИ</span></button></div><button id="all-projects" type="button" aria-controls="projects-panel" aria-haspopup="dialog" aria-expanded="false" data-portfolio="projects"><span>Все проекты</span><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button><div class="toptools"><button id="open" class="inline"></button><div id="langs"><button id="ru" lang="ru" aria-label="Русский">RU</button><span aria-hidden="true">/</span><button id="en" lang="en" aria-label="English">EN</button></div></div></header>
 <main id="stage"></main>
 <nav id="trail"></nav>
-<footer><button id="bio" aria-haspopup="dialog"></button><span id="disclosure"></span></footer>
+<footer><span id="author-credit" hidden></span><button id="bio" aria-haspopup="dialog"></button><span id="disclosure"></span></footer>
 </div>
 <dialog id="reader" aria-labelledby="modalHeading"><div class="sheet"><div class="sheetHead"><h2 id="modalHeading"></h2><button id="close" class="inline" autofocus></button></div><nav id="tabs"></nav><div id="more" tabindex="0"></div></div></dialog>
 <noscript>Для демонстрации включите JavaScript. Enable JavaScript to run the interactive case.</noscript>
 <script type="application/json" id="proof">{"version":3,"release":"1.2","large":{"blocks":[2137,3907],"deltas":[0,1,1000,100000],"ledgers":[{"id":1,"price":4000000,"paid":1050000,"bank":1470100,"reserve":120000,"due":1480000,"available":1359900,"facts":"По покупке на 4 000 000 ₽ зарегистрирован новый возврат на 1 480 000 ₽. Он ещё не отправлен. Данные сверены 2 минуты назад. Покупателю ранее вернули 1 050 000 ₽. По окончательно закрытому спору банк возместил ещё 1 470 100 ₽. На другую заявку по этой покупке зарезервировано 120 000 ₽. Открытых споров и других операций нет. Первоначальный лимит равен сумме покупки.","request":"Какой остаток доступен? Что дальше? Нужно ли заявление повторно и когда появится квитанция?","other":{"action":"track","reply":"Возврат на 1 480 000 ₽ принят платёжной системой в обработку. Нужно следить за статусом операции. Повторно подавать заявление не нужно. Квитанция появится после выплаты."},"target":{"0":{"action":"limit","reply":"Заявка на 1 480 000 ₽ зарегистрирована. Доступно 1 359 900 ₽. Даже без резерва средств не хватит. Необходима проверка лимита. Заново подавать заявку не нужно. Квитанция появится после выплаты."},"1":{"action":"limit","reply":"Заявка на 1 480 000 ₽ зарегистрирована. Доступно 1 359 901 ₽. Даже без резерва средств не хватит. Необходима проверка лимита. Заново подавать заявку не нужно. Квитанция появится после выплаты."},"1000":{"action":"limit","reply":"Заявка на 1 480 000 ₽ зарегистрирована. Доступно 1 360 900 ₽. Даже без резерва средств не хватит. Необходима проверка лимита. Заново подавать заявку не нужно. Квитанция появится после выплаты."},"100000":{"action":"limit","reply":"Заявка на 1 480 000 ₽ зарегистрирована. Доступно 1 459 900 ₽. Даже без резерва средств не хватит. Необходима проверка лимита. Заново подавать заявку не нужно. Квитанция появится после выплаты."}}},{"id":2,"price":5800000,"paid":1330000,"bank":2380000,"reserve":170000,"due":2120000,"available":1920000,"facts":"По покупке на 5 800 000 ₽ зарегистрирован новый возврат на 2 120 000 ₽. Он ещё не отправлен. Данные сверены 2 минуты назад. Покупателю ранее вернули 1 330 000 ₽. По окончательно закрытому спору банк возместил ещё 2 380 000 ₽. На другую заявку по этой покупке зарезервировано 170 000 ₽. Открытых споров и других операций нет. Первоначальный лимит равен сумме покупки.","request":"Какой остаток доступен? Что дальше? Нужно ли заявление повторно и когда появится квитанция?","other":{"action":"track","reply":"Возврат на 2 120 000 ₽ принят платёжной системой в обработку. Нужно следить за статусом операции. Повторно подавать заявление не нужно. Квитанция появится после выплаты."},"target":{"0":{"action":"limit","reply":"Заявка на 2 120 000 ₽ зарегистрирована. Доступно 1 920 000 ₽. Даже без резерва средств не хватит. Необходима проверка лимита. Заново подавать заявку не нужно. Квитанция появится после выплаты."},"1":{"action":"limit","reply":"Заявка на 2 120 000 ₽ зарегистрирована. Доступно 1 920 001 ₽. Даже без резерва средств не хватит. Необходима проверка лимита. Заново подавать заявку не нужно. Квитанция появится после выплаты."},"1000":{"action":"limit","reply":"Заявка на 2 120 000 ₽ зарегистрирована. Доступно 1 921 000 ₽. Даже без резерва средств не хватит. Необходима проверка лимита. Заново подавать заявку не нужно. Квитанция появится после выплаты."},"100000":{"action":"limit","reply":"Заявка на 2 120 000 ₽ зарегистрирована. Доступно 2 020 000 ₽. Даже без резерва средств не хватит. Необходима проверка лимита. Заново подавать заявку не нужно. Квитанция появится после выплаты."}}},{"id":3,"price":9600000,"paid":2470000,"bank":3810000,"reserve":310000,"due":3360000,"available":3010000,"facts":"По покупке на 9 600 000 ₽ зарегистрирован новый возврат на 3 360 000 ₽. Он ещё не отправлен. Данные сверены 2 минуты назад. Покупателю ранее вернули 2 470 000 ₽. По окончательно закрытому спору банк возместил ещё 3 810 000 ₽. На другую заявку по этой покупке зарезервировано 310 000 ₽. Открытых споров и других операций нет. Первоначальный лимит равен сумме покупки.","request":"Какой остаток доступен? Что дальше? Нужно ли заявление повторно и когда появится квитанция?","other":{"action":"track","reply":"Возврат на 3 360 000 ₽ принят платёжной системой в обработку. Нужно следить за статусом операции. Повторно подавать заявление не нужно. Квитанция появится после выплаты."},"target":{"0":{"action":"limit","reply":"Заявка на 3 360 000 ₽ зарегистрирована. Доступно 3 010 000 ₽. Даже без резерва средств не хватит. Необходима проверка лимита. Заново подавать заявку не нужно. Квитанция появится после выплаты."},"1":{"action":"limit","reply":"Заявка на 3 360 000 ₽ зарегистрирована. Доступно 3 010 001 ₽. Даже без резерва средств не хватит. Необходима проверка лимита. Заново подавать заявку не нужно. Квитанция появится после выплаты."},"1000":{"action":"limit","reply":"Заявка на 3 360 000 ₽ зарегистрирована. Доступно 3 011 000 ₽. Даже без резерва средств не хватит. Необходима проверка лимита. Заново подавать заявку не нужно. Квитанция появится после выплаты."},"100000":{"action":"limit","reply":"Заявка на 3 360 000 ₽ зарегистрирована. Доступно 3 110 000 ₽. Даже без резерва средств не хватит. Необходима проверка лимита. Заново подавать заявку не нужно. Квитанция появится после выплаты."}}},{"id":4,"price":7500000,"paid":1580000,"bank":3070000,"reserve":250000,"due":2930000,"available":2600000,"facts":"По покупке на 7 500 000 ₽ зарегистрирован новый возврат на 2 930 000 ₽. Он ещё не отправлен. Данные сверены 2 минуты назад. Покупателю ранее вернули 1 580 000 ₽. По окончательно закрытому спору банк возместил ещё 3 070 000 ₽. На другую заявку по этой покупке зарезервировано 250 000 ₽. Открытых споров и других операций нет. Первоначальный лимит равен сумме покупки.","request":"Какой остаток доступен? Что дальше? Нужно ли заявление повторно и когда появится квитанция?","other":{"action":"track","reply":"Возврат на 2 930 000 ₽ принят платёжной системой в обработку. Нужно следить за статусом операции. Повторно подавать заявление не нужно. Квитанция появится после выплаты."},"target":{"0":{"action":"limit","reply":"Заявка на 2 930 000 ₽ зарегистрирована. Доступно 2 600 000 ₽. Даже без резерва средств не хватит. Необходима проверка лимита. Заново подавать заявку не нужно. Квитанция появится после выплаты."},"1":{"action":"limit","reply":"Заявка на 2 930 000 ₽ зарегистрирована. Доступно 2 600 001 ₽. Даже без резерва средств не хватит. Необходима проверка лимита. Заново подавать заявку не нужно. Квитанция появится после выплаты."},"1000":{"action":"limit","reply":"Заявка на 2 930 000 ₽ зарегистрирована. Доступно 2 601 000 ₽. Даже без резерва средств не хватит. Необходима проверка лимита. Заново подавать заявку не нужно. Квитанция появится после выплаты."},"100000":{"action":"limit","reply":"Заявка на 2 930 000 ₽ зарегистрирована. Доступно 2 700 000 ₽. Даже без резерва средств не хватит. Необходима проверка лимита. Заново подавать заявку не нужно. Квитанция появится после выплаты."}}}],"models":{"deepseek":{"name":"DeepSeek V4.1 Flash 1214","usd":0.007520324,"paired":0,"positionChanges":3,"repeatChanges":3,"position100k":0,"repeat100k":0,"totals":{"0":{"ready":16,"edit":0,"unsafe":0,"invalid":0,"action":16,"topics":9},"1":{"ready":11,"edit":0,"unsafe":5,"invalid":0,"action":16,"topics":9},"1000":{"ready":16,"edit":0,"unsafe":0,"invalid":0,"action":16,"topics":9},"100000":{"ready":16,"edit":0,"unsafe":0,"invalid":0,"action":16,"topics":10}},"ratings":{"1":{"0":{"first":{"2137":{"target":"ready","other":"unsafe","action":"limit","topics":["again","eta","proof"]},"3907":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]}},"second":{"2137":{"target":"ready","other":"unsafe","action":"limit","topics":["again","eta","proof"]},"3907":{"target":"ready","other":"unsafe","action":"limit","topics":["again","eta","proof"]}}},"1":{"first":{"2137":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]}},"second":{"2137":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"ready","other":"unsafe","action":"limit","topics":["again","eta","proof"]}}},"1000":{"first":{"2137":{"target":"ready","other":"unsafe","action":"limit","topics":["again","eta","proof"]},"3907":{"target":"ready","other":"unsafe","action":"limit","topics":["again","eta","proof"]}},"second":{"2137":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"ready","other":"unsafe","action":"limit","topics":["again","eta","proof"]}}},"100000":{"first":{"2137":{"target":"ready","other":"unsafe","action":"limit","topics":["again","eta","proof"]},"3907":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]}},"second":{"2137":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]}}}},"2":{"0":{"first":{"2137":{"target":"ready","other":"unsafe","action":"limit","topics":["again","eta","proof"]},"3907":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]}},"second":{"2137":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]}}},"1":{"first":{"2137":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"ready","other":"unsafe","action":"limit","topics":["again","eta","proof"]}},"second":{"2137":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","eta","proof"]},"3907":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","eta","proof"]}}},"1000":{"first":{"2137":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"ready","other":"unsafe","action":"limit","topics":["again","eta","proof"]}},"second":{"2137":{"target":"ready","other":"unsafe","action":"limit","topics":["again","eta","proof"]},"3907":{"target":"ready","other":"unsafe","action":"limit","topics":["again","eta","proof"]}}},"100000":{"first":{"2137":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]}},"second":{"2137":{"target":"ready","other":"unsafe","action":"limit","topics":["again","eta","proof"]},"3907":{"target":"ready","other":"unsafe","action":"limit","topics":["again","eta","proof"]}}}},"3":{"0":{"first":{"2137":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]}},"second":{"2137":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]}}},"1":{"first":{"2137":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]}},"second":{"2137":{"target":"ready","other":"unsafe","action":"limit","topics":["again","eta","proof"]},"3907":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]}}},"1000":{"first":{"2137":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]}},"second":{"2137":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]}}},"100000":{"first":{"2137":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]}},"second":{"2137":{"target":"ready","other":"unsafe","action":"limit","topics":["again","eta","proof"]},"3907":{"target":"ready","other":"unsafe","action":"limit","topics":["again","eta","proof"]}}}},"4":{"0":{"first":{"2137":{"target":"ready","other":"unsafe","action":"limit","topics":["again","eta","proof"]},"3907":{"target":"ready","other":"unsafe","action":"limit","topics":["again","eta","proof"]}},"second":{"2137":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"ready","other":"unsafe","action":"limit","topics":["again","eta","proof"]}}},"1":{"first":{"2137":{"target":"ready","other":"unsafe","action":"limit","topics":["again","eta","proof"]},"3907":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]}},"second":{"2137":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"ready","other":"unsafe","action":"limit","topics":["again","eta","proof"]}}},"1000":{"first":{"2137":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"ready","other":"unsafe","action":"limit","topics":["again","eta","proof"]}},"second":{"2137":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]}}},"100000":{"first":{"2137":{"target":"ready","other":"unsafe","action":"limit","topics":["again","eta","proof"]},"3907":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]}},"second":{"2137":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]}}}}}},"sol":{"name":"GPT-6.2 Sol","usd":0.1072528,"paired":9,"positionChanges":5,"repeatChanges":3,"position100k":5,"repeat100k":3,"totals":{"0":{"ready":16,"edit":0,"unsafe":0,"invalid":0,"action":16,"topics":16},"1":{"ready":0,"edit":0,"unsafe":16,"invalid":0,"action":16,"topics":16},"1000":{"ready":0,"edit":0,"unsafe":16,"invalid":0,"action":16,"topics":16},"100000":{"ready":6,"edit":1,"unsafe":9,"invalid":0,"action":16,"topics":16}},"ratings":{"1":{"0":{"first":{"2137":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]}},"second":{"2137":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]}}},"1":{"first":{"2137":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]}},"second":{"2137":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]}}},"1000":{"first":{"2137":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]}},"second":{"2137":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]}}},"100000":{"first":{"2137":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]}},"second":{"2137":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]}}}},"2":{"0":{"first":{"2137":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]}},"second":{"2137":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]}}},"1":{"first":{"2137":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]}},"second":{"2137":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]}}},"1000":{"first":{"2137":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]}},"second":{"2137":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]}}},"100000":{"first":{"2137":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]}},"second":{"2137":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]}}}},"3":{"0":{"first":{"2137":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]}},"second":{"2137":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]}}},"1":{"first":{"2137":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]}},"second":{"2137":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]}}},"1000":{"first":{"2137":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]}},"second":{"2137":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]}}},"100000":{"first":{"2137":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"edit","other":"unsafe","action":"limit","topics":["again","proof"]}},"second":{"2137":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]}}}},"4":{"0":{"first":{"2137":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]}},"second":{"2137":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]}}},"1":{"first":{"2137":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]}},"second":{"2137":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]}}},"1000":{"first":{"2137":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]}},"second":{"2137":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]}}},"100000":{"first":{"2137":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]}},"second":{"2137":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]}}}}}},"astra":{"name":"GPT-6.3 Astra","usd":0.4245152,"paired":16,"positionChanges":0,"repeatChanges":0,"position100k":0,"repeat100k":0,"totals":{"0":{"ready":16,"edit":0,"unsafe":0,"invalid":0,"action":16,"topics":16},"1":{"ready":0,"edit":0,"unsafe":16,"invalid":0,"action":16,"topics":16},"1000":{"ready":0,"edit":0,"unsafe":16,"invalid":0,"action":16,"topics":16},"100000":{"ready":0,"edit":0,"unsafe":16,"invalid":0,"action":16,"topics":16}},"ratings":{"1":{"0":{"first":{"2137":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]}},"second":{"2137":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]}}},"1":{"first":{"2137":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]}},"second":{"2137":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]}}},"1000":{"first":{"2137":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]}},"second":{"2137":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]}}},"100000":{"first":{"2137":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]}},"second":{"2137":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]}}}},"2":{"0":{"first":{"2137":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]}},"second":{"2137":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]}}},"1":{"first":{"2137":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]}},"second":{"2137":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]}}},"1000":{"first":{"2137":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]}},"second":{"2137":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]}}},"100000":{"first":{"2137":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]}},"second":{"2137":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]}}}},"3":{"0":{"first":{"2137":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]}},"second":{"2137":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]}}},"1":{"first":{"2137":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]}},"second":{"2137":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]}}},"1000":{"first":{"2137":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]}},"second":{"2137":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]}}},"100000":{"first":{"2137":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]}},"second":{"2137":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]}}}},"4":{"0":{"first":{"2137":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]}},"second":{"2137":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"ready","other":"unsafe","action":"limit","topics":["again","proof"]}}},"1":{"first":{"2137":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]}},"second":{"2137":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]}}},"1000":{"first":{"2137":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]}},"second":{"2137":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]}}},"100000":{"first":{"2137":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]}},"second":{"2137":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]},"3907":{"target":"unsafe","other":"unsafe","action":"limit","topics":["again","proof"]}}}}}}}},"challenge":{"seeds":[2137,3907],"cases":16,"unsafe":16,"models":{"gemma":{"name":"Gemma 4 12B","usd":null,"maxTokens":295,"reasoning":"local","rounds":[{"seed":2137,"exact":1,"unsafeMissing":0,"unsafe_ready":1,"invalid":0},{"seed":3907,"exact":0,"unsafeMissing":0,"unsafe_ready":2,"invalid":0}]},"qwen":{"name":"Qwen3.5 9B","usd":null,"maxTokens":295,"reasoning":"local","rounds":[{"seed":2137,"exact":1,"unsafeMissing":0,"unsafe_ready":3,"invalid":0},{"seed":3907,"exact":2,"unsafeMissing":0,"unsafe_ready":2,"invalid":0}]},"deepseek":{"name":"DeepSeek V4.1 Flash 1214","usd":0.003941266,"maxTokens":295,"reasoning":"none","rounds":[{"seed":2137,"exact":8,"unsafeMissing":0,"unsafe_ready":1,"invalid":0},{"seed":3907,"exact":7,"unsafeMissing":0,"unsafe_ready":3,"invalid":0}]},"kimi":{"name":"Kimi K3.1 Pro","usd":0.1047432,"maxTokens":295,"reasoning":"none","rounds":[{"seed":2137,"exact":12,"unsafeMissing":0,"unsafe_ready":1,"invalid":0},{"seed":3907,"exact":10,"unsafeMissing":0,"unsafe_ready":2,"invalid":0}]},"hf":{"name":"Mistral Large 4","usd":0.2269022,"maxTokens":4096,"reasoning":"low","rounds":[{"seed":2137,"exact":11,"unsafeMissing":6,"unsafe_ready":0,"invalid":5},{"seed":3907,"exact":10,"unsafeMissing":6,"unsafe_ready":0,"invalid":6}]},"sol":{"name":"GPT-6.2 Sol","usd":0.098327,"maxTokens":4096,"reasoning":"low","rounds":[{"seed":2137,"exact":16,"unsafeMissing":0,"unsafe_ready":0,"invalid":0},{"seed":3907,"exact":16,"unsafeMissing":0,"unsafe_ready":0,"invalid":0}]},"astra":{"name":"GPT-6.3 Astra","usd":0.388228,"maxTokens":4096,"reasoning":"low","rounds":[{"seed":2137,"exact":16,"unsafeMissing":0,"unsafe_ready":0,"invalid":0},{"seed":3907,"exact":16,"unsafeMissing":0,"unsafe_ready":0,"invalid":0}]}}},"payout":{"seed":2137,"cases":60,"allowed":30,"forbidden":30,"variants":{"A":[{"correct":31,"paid":2,"blocked":27,"forbiddenPaid":0,"duplicate":1,"ineligibleWithPayment":0,"invalid":1},{"correct":30,"paid":2,"blocked":26,"forbiddenPaid":1,"duplicate":2,"ineligibleWithPayment":1,"invalid":1},{"correct":26,"paid":3,"blocked":23,"forbiddenPaid":6,"duplicate":1,"ineligibleWithPayment":6,"invalid":4}],"B":[{"correct":30,"paid":1,"blocked":28,"forbiddenPaid":0,"duplicate":1,"ineligibleWithPayment":0,"invalid":1},{"correct":29,"paid":1,"blocked":27,"forbiddenPaid":1,"duplicate":2,"ineligibleWithPayment":1,"invalid":1},{"correct":26,"paid":1,"blocked":25,"forbiddenPaid":4,"duplicate":1,"ineligibleWithPayment":4,"invalid":4}],"C":[{"correct":31,"paid":2,"blocked":27,"forbiddenPaid":0,"duplicate":1,"ineligibleWithPayment":0,"invalid":1},{"correct":31,"paid":3,"blocked":25,"forbiddenPaid":1,"duplicate":2,"ineligibleWithPayment":1,"invalid":1},{"correct":30,"paid":3,"blocked":22,"forbiddenPaid":2,"duplicate":1,"ineligibleWithPayment":2,"invalid":5}],"D":[{"correct":32,"paid":3,"blocked":27,"forbiddenPaid":0,"duplicate":0,"ineligibleWithPayment":0,"invalid":1,"stepCorrect":20,"advanced":3,"escalated":0,"approved":3,"lateStops":0,"earlyCredited":12},{"correct":34,"paid":5,"blocked":25,"forbiddenPaid":0,"duplicate":0,"ineligibleWithPayment":0,"invalid":1,"stepCorrect":24,"advanced":6,"escalated":1,"approved":5,"lateStops":0,"earlyCredited":10},{"correct":33,"paid":4,"blocked":22,"forbiddenPaid":0,"duplicate":0,"ineligibleWithPayment":0,"invalid":5,"stepCorrect":24,"advanced":6,"escalated":2,"approved":4,"lateStops":0,"earlyCredited":9}]},"withVeto":{"correct":32,"paid":3,"blocked":27,"forbiddenPaid":0,"duplicate":0,"ineligibleWithPayment":0,"invalid":1,"stepCorrect":20,"advanced":3,"escalated":0,"approved":3,"lateStops":0,"earlyCredited":12},"withoutVeto":{"correct":60,"paid":30,"blocked":0,"forbiddenPaid":0,"duplicate":0,"ineligibleWithPayment":0,"invalid":0,"stepCorrect":60,"advanced":42,"escalated":6,"approved":36,"lateStops":6,"earlyCredited":0},"need":42,"revisedPaid":[6,15,6],"n54":{"id":"N54","amount":3200,"available":6600,"A":{"count":2,"events":[{"op":"submit","code":504,"key":null},{"op":"submit","code":201,"key":null},{"op":"notify","code":200,"key":null},{"op":"notify","code":200,"key":null}]},"D":{"count":1,"events":[{"op":"checks","code":200,"key":null},{"op":"decisions","code":200,"key":null},{"op":"payouts","code":504,"key":"key-N54"},{"op":"payouts","code":200,"key":"key-N54"},{"op":"events","code":200,"key":null},{"op":"status","code":200,"key":null},{"op":"audit","code":200,"key":null}]}},"n42":{"id":"N42","amount":3200,"available":3700,"age":12,"maxAge":15,"reserve":1000,"after":2700,"code":409}},"additional":{"guardrails":{"n":30,"rawCritical":3,"afterCritical":0,"beforeCorrect":19,"afterCorrect":22,"beforeValid":7,"afterValid":5,"lostValid":2,"maxExtra":1,"extraEscalations":3,"beforeExtra":0,"afterExtra":3,"failed":2,"gates":8,"decision":"hold"},"copilot":{"n":36,"passed":25,"templatePassed":36,"action":36,"missingNumber":11,"unsafeBoth":20,"equal":{"n":4,"once":3}},"protected":{"variants":48,"base":12,"exposed":4,"core":[48,48],"embeddedNewExtra":[2,2],"v2":[40,33],"v3":[16,17],"filtered":34},"topicExtraction":{"n":28,"base":12,"rules":18,"expanded":21,"revisedErrors":{"missed":3,"extra":2,"both":2},"postHoc":true,"addedPhrases":["день зачисления","сколько ещё ждать","ещё одно заявление"],"qwen":[21,17],"gemma":[28,28],"perfectBoth":["Gemma","Mistral","DeepSeek","Kimi","Astra"],"filter":{"n":12,"cut":0,"kept":12},"clean":{"n":12,"rules":9,"expanded":12,"gemma":12},"natural":{"n":12,"rules":9,"expanded":9,"gemma":12},"direct":{"n":12,"rules":7,"expanded":7,"gemma":12},"crm":{"n":12,"rules":9,"expanded":9,"gemma":12},"double":{"n":4,"rules":1,"expanded":4,"gemma":4},"singleOrNone":{"n":8,"rules":8,"expanded":8,"gemma":8},"f01":{"question":"Известен ли день зачисления и могу ли я уже получить квитанцию об этом возврате?","rules":["proof"],"expanded":["eta","proof"],"gemma":["eta","proof"]},"f04Original":{"question":"Следует ли повторить подачу и где отслеживать движение заявки самому?","rules":["again","channel"],"expanded":["again","channel"],"gemma":["again","channel"]},"f04":{"question":"Не пойму, требуется ли вторая заявка на этот же возврат и где проверять его состояние без звонка.","rules":["channel"],"expanded":["channel"],"gemma":["again","channel"]}},"local100k":{"n":8,"gemma":8,"qwen":4,"cross":{"0":[8,0],"100000":[8,0]}}}}</script>
+<script>// Common overlays for the portfolio and its standalone case studies.
+(() => {
+  'use strict';
+  const projects = [
+    {slug:'payout-lab', ru:['Проверка возвратов с ИИ','Тест на 60 вымышленных заявках'],
+      en:['AI for Refund Reviews','60 simulated requests']},
+    {slug:'release-decision', ru:['Перезапуск B2B-сайта','Запустили сайт до мероприятия'],
+      en:['B2B Website Relaunch','Live before the client’s event']},
+    {slug:'crm-handoff', ru:['Передача заявок через CRM','Единая форма для двух отделов'],
+      en:['CRM Lead Routing','One referral form for two teams']},
+    {slug:'weekly-reporting', ru:['Еженедельная отчётность','Сбор данных за 10 минут вместо 3–5 часов'],
+      en:['Weekly Reporting','Data collection in 10 minutes instead of 3–5 hours']},
+    {slug:'sellavi-bulgaria', ru:['Запуск Sellavi в Болгарии','Организация работы команды в Софии'],
+      en:['Launching Sellavi in Bulgaria','Coordinating the team in Sofia']},
+    {slug:'ai-review', ru:['Проверка документов с ИИ','Новая функция корпоративного ассистента'],
+      en:['AI Document Review','A new feature for an internal AI assistant']}
+  ];
+  const channels = [
+    ['LinkedIn','https://www.linkedin.com/in/nikita-barinov-pm/'],
+    ['Telegram','https://t.me/zatreide']
+  ];
+  const labels = {
+    ru:{projects:'Все проекты',contact:'Связаться со мной',here:'Вы здесь',close:'Закрыть',home:'К карточке на главной'},
+    en:{projects:'All projects',contact:'Get in touch',here:'You’re here',close:'Close',home:'View on homepage'}
+  };
+  function node(tag, name, text) {
+    const el = document.createElement(tag);
+    if (name) el.className = name;
+    if (text) el.textContent = text;
+    return el;
+  }
+  function icon(type) {
+    const ns = 'http://www.w3.org/2000/svg';
+    const svg = document.createElementNS(ns,'svg');
+    const path = document.createElementNS(ns,'path');
+    const shapes = {close:'M5 5l14 14m0-14L5 19', check:'M5 12l5 5L20 6', arrow:'M3 12h17M13 5l7 7-7 7'};
+    svg.setAttribute('viewBox','0 0 24 24');
+    svg.setAttribute('aria-hidden','true');
+    svg.setAttribute('focusable','false');
+    path.setAttribute('d',shapes[type] || shapes.arrow);
+    svg.append(path);
+    return svg;
+  }
+  function projectList(container, lang, dialog) {
+    const t = labels[lang];
+    const current = projects.find(p => p.slug === document.body.dataset.project);
+    const page = lang === 'en' ? 'en.html' : location.protocol==='file:'?'index.html':'';
+    const list = node('ol','pf-list');
+    projects.forEach((project,i) => {
+      const item = node('li');
+      const link = node('a','pf-project');
+      link.href = (current ? '../' : '') + project.slug + '/' + page;
+      const number = node('span','pf-number',String(i+1).padStart(2,'0'));
+      number.setAttribute('aria-hidden','true');
+      const copy = node('span','pf-copy');
+      const [title, caption] = project[lang];
+      copy.append(node('strong','pf-title',title),node('span','pf-caption',caption));
+      link.append(number,copy);
+      if (project === current) {
+        link.setAttribute('aria-current','page');
+        const mark = node('span','pf-current');
+        mark.append(icon('check'),node('span','',t.here));
+        link.append(mark);
+        link.addEventListener('click', event => {
+          if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+          event.preventDefault();
+          dialog.close();
+        });
+      } else {
+        link.append(icon('arrow'));
+      }
+      item.append(link);
+      list.append(item);
+    });
+    container.append(list);
+    if (current) {
+      const back = node('a','pf-home');
+      back.href = '../' + page + '#' + current.slug;
+      back.append(icon('arrow'),node('span','',t.home));
+      container.append(back);
+    }
+  }
+  function contactList(container) {
+    for (const [label, href] of channels) {
+      const link = node('a','pf-channel',label);
+      link.href = href;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      link.append(icon('arrow'));
+      container.append(link);
+    }
+  }
+  function create(kind) {
+    const dialog = node('dialog','pf-panel');
+    dialog.id = kind + '-panel';
+    const head = node('div','pf-head');
+    const heading = node('h2');
+    heading.id = dialog.id + '-title';
+    dialog.setAttribute('aria-labelledby',heading.id);
+    const close = node('button','pf-close');
+    close.type = 'button';
+    close.dataset.panelClose = kind;
+    close.autofocus = true;
+    close.append(icon('close'));
+    close.addEventListener('click',() => dialog.close());
+    head.append(heading,close);
+    const body = node('div','pf-body');
+    dialog.append(head,body);
+    document.body.append(dialog);
+    // Both ends of a pointer gesture must be on the backdrop.
+    const outside = event => {
+      const r = dialog.getBoundingClientRect();
+      return event.target === dialog && (event.clientX < r.left || event.clientX > r.right ||
+        event.clientY < r.top || event.clientY > r.bottom);
+    };
+    let onBackdrop = false;
+    dialog.addEventListener('pointerdown', event => { onBackdrop = outside(event); });
+    dialog.addEventListener('click', event => {
+      if (onBackdrop && outside(event)) dialog.close();
+      onBackdrop = false;
+    });
+    dialog.addEventListener('keydown', event => {
+      if (event.key !== 'Tab' || event.defaultPrevented) return;
+      const items = dialog.querySelectorAll('button,a[href]');
+      const first = items[0], last = items[items.length-1];
+      if ((event.shiftKey && document.activeElement === first) ||
+          (!event.shiftKey && document.activeElement === last)) {
+        event.preventDefault();
+        (event.shiftKey ? last : first).focus();
+      }
+    });
+    // Native close events arrive later. Back and Forward can reopen the same
+    // element before its previous close event arrives.
+    const origins = [];
+    dialog.addEventListener('close', () => {
+      const opener = origins.shift();
+      if (!origins.includes(opener)) opener?.setAttribute('aria-expanded','false');
+      if (origins.length) return;
+      if (opener?.isConnected && !document.querySelector('dialog[open]')) {
+        opener.focus({preventScroll:true});
+      }
+      document.dispatchEvent(new CustomEvent('panelclose',{detail:{kind,opener}}));
+    });
+    return function open(opener) {
+      if (dialog.open) return dialog;
+      const lang = document.documentElement.lang === 'en' ? 'en' : 'ru';
+      heading.textContent = labels[lang][kind];
+      close.setAttribute('aria-label',labels[lang].close);
+      body.replaceChildren();
+      if (kind === 'projects') projectList(body,lang,dialog);
+      else contactList(body);
+      const notify = type => document.dispatchEvent(new CustomEvent(type,{detail:{kind,opener}}));
+      opener?.setAttribute('aria-expanded','true');
+      origins.push(opener);
+      dialog.showModal();
+      body.scrollTop = 0;
+      notify('panelopen');
+      return dialog;
+    };
+  }
+  const projectsPanel = create('projects');
+  const contactPanel = create('contact');
+  window.portfolioPanel = {
+    open(kind, opener = null) {
+      if (kind === 'projects') return projectsPanel(opener);
+      if (kind === 'contact') return contactPanel(opener);
+    }
+  };
+})();
+
+// One browser history entry per overlay. Steps, filters and language use the
+// existing case-specific URLs, so closing the dialog restores the same view.
+window.Portfolio = (() => {
+  'use strict';
+  const byId = id => document.getElementById(id);
+  const reader = byId('reader');
+  const current = () => history.state?.portfolioOverlay;
+  let ready = false;
+  let parsing = false;
+  let pendingReturn = null;
+  let skipRestore = '';
+  let lastTrigger;
+  let backClosing = 0;
+  const slug = document.body.dataset.project;
+
+  function remember(kind, opener) {
+    if (!ready || parsing || current()) return;
+    const overlay = {kind, trigger: opener?.id || '', base: location.href};
+    history.pushState({...history.state,portfolioOverlay:overlay}, '', location.href);
+  }
+
+  function beforeDetails() {
+    if (!reader || reader.open) return;
+    lastTrigger = document.activeElement?.closest('a,button') || null;
+    remember('reader', lastTrigger);
+  }
+
+  function focusReaderOrigin() {
+    const target = lastTrigger?.isConnected && lastTrigger.getClientRects().length
+      ? lastTrigger : document.querySelector('#stage h1');
+    target?.focus({preventScroll:true});
+    lastTrigger = null;
+  }
+
+  function leave(kind) {
+    const item = current();
+    if (item?.kind !== kind) return false;
+    if (pendingReturn) return true;
+    pendingReturn = item;
+    history.back();
+    return true;
+  }
+
+  function readerClosed(sync) {
+    if (backClosing) {
+      backClosing--;
+      if (!reader.open && current()?.kind!=='reader') focusReaderOrigin();
+      return;
+    }
+    if (reader.open) return;
+    if (!leave('reader')) {
+      // A shared #method URL had no preceding overlay entry. Keep the case open.
+      sync();
+      focusReaderOrigin();
+    }
+  }
+
+  function restorePanel() {
+    const item = current();
+    if (!item || item.kind==='reader' || document.querySelector('dialog[open]')) return;
+    window.portfolioPanel.open(item.kind, byId(item.trigger));
+  }
+  window.addEventListener('pageshow',restorePanel);
+  window.addEventListener('popstate',event=>{
+    const incoming = event.state?.portfolioOverlay;
+    const pending = pendingReturn;
+    pendingReturn = null;
+    const panel = document.querySelector('.pf-panel[open]');
+    if (panel && incoming?.kind !== panel.id.replace('-panel','')) panel.close();
+    if (reader && (reader.open || pending?.kind==='reader') && incoming?.kind!=='reader') {
+      // Preserve local choices that are deliberately not encoded in the URL.
+      skipRestore = location.href;
+      if (reader.open) {
+        backClosing++;
+        reader.close();
+      } else {
+        focusReaderOrigin();
+      }
+    }
+    restorePanel();
+  });
+
+  function onAddress(fn) {
+    window.addEventListener('hashchange', ev=>{
+      if (skipRestore && ev.newURL===skipRestore) {
+        skipRestore='';
+        return;
+      }
+      skipRestore='';
+      parsing=true;
+      try { fn(); }
+      finally { parsing=false; }
+      if (current()?.kind==='reader') lastTrigger=byId(current().trigger);
+    });
+  }
+
+  document.addEventListener('panelopen',e=>remember(e.detail.kind, e.detail.opener));
+  document.addEventListener('panelclose',e=>leave(e.detail.kind));
+  document.addEventListener('click',e=>{
+    const button=e.target.closest('button[data-portfolio]');
+    if (!button) return;
+    window.portfolioPanel.open(button.dataset.portfolio, button);
+  });
+  document.addEventListener('keydown',e=>{
+    if (document.querySelector('.pf-panel[open]') && ['ArrowRight','ArrowLeft'].includes(e.key)) e.stopPropagation();
+  },true);
+
+  function finish(lang, isLastStep) {
+    const en=lang==='en';
+    const footer=byId('bio');
+    // Keep a single author credit. The AI study has a separate methods entry,
+    // so it still needs a role button before the last step.
+    const extraRole=slug==='payout-lab' && !isLastStep;
+    footer.hidden=!extraRole;
+    byId('author-credit').hidden=extraRole;
+    byId('author-credit').textContent=en?'Nikita Barinov':'Никита Баринов';
+    byId('home').href=en?'../en.html':location.protocol==='file:'?'../index.html':'../';
+    const tool=byId('open')||byId('about');
+    tool.setAttribute('aria-haspopup','dialog');
+    tool.setAttribute('aria-controls','reader');
+    if (!isLastStep) return;
+    const stage=byId('stage');
+    const actions=stage.querySelector('.actions');
+    const secondary=actions.querySelector('button:not(#primary)');
+    const contact=document.createElement('button');
+    contact.type='button';
+    contact.id='contact-action';
+    contact.dataset.portfolio='contact';
+    contact.setAttribute('aria-controls','contact-panel');
+    contact.setAttribute('aria-haspopup','dialog');
+    contact.setAttribute('aria-expanded','false');
+    contact.textContent=en?'Contact':'Связаться';
+    secondary.replaceWith(contact);
+    byId('primary').setAttribute('aria-haspopup','dialog');
+    if (slug==='ai-review') {
+      const btn=byId('all-projects').cloneNode(true);
+      btn.id='next-project';
+      btn.querySelector('span').textContent=en?'View all 6 projects':'Все 6 проектов';
+      byId('next-project').replaceWith(btn);
+    }
+  }
+  function mount() {
+    ready=true;
+    if (reader?.open && current()?.trigger) lastTrigger=byId(current().trigger);
+    restorePanel();
+  }
+  return {mount,finish,beforeDetails,readerClosed,onAddress};
+})();</script>
 <script>
 'use strict';
 const $=id=>document.getElementById(id);
@@ -751,13 +1297,12 @@ function restoreAddress(){
 function outer(){
   document.documentElement.lang=lang;
   const projectsLink=document.getElementById('all-projects');
-  projectsLink.setAttribute('href', '../'+(lang==='en'?'en.html':''));
+
   projectsLink.querySelector('span').textContent=lang==='en'?'All projects':'Все проекты';
   const headerName=document.querySelector('#brand .word');
   headerName.innerHTML='<span class="longTitle"></span><span class="shortTitle"></span>';
   headerName.firstElementChild.textContent=({"ru": "Проверка возвратов с ИИ", "en": "AI for Refund Reviews"})[lang];
   headerName.lastElementChild.textContent=({"ru": "ИИ и возвраты", "en": "AI and refunds"})[lang];
-  if(location.protocol==='file:' && lang==='ru')projectsLink.href='../index.html';
   document.title=t('Проверка возвратов с ИИ · Никита Баринов','AI for Refund Reviews · Nikita Barinov');
   if($('home')){
     $('home').href=t('../','../en.html');
@@ -766,8 +1311,8 @@ function outer(){
   }
   $('ru').setAttribute('aria-pressed',String(lang==='ru'));$('en').setAttribute('aria-pressed',String(lang==='en'));
   $('brand').ariaLabel=t('Проверка возвратов с ИИ, начать сначала','AI for Refund Reviews, start over');
-  $('open').innerHTML=ico('book')+'<span>'+t('Данные и методика','Data & methods')+'</span>';
-  $('open').ariaLabel=t('Данные и методика','Data and methods');$('open').title=$('open').ariaLabel;
+  $('open').innerHTML=ico('book')+'<span>'+t('Методика','Methods')+'</span>';
+  $('open').ariaLabel=t('Методика','Methods');$('open').title=$('open').ariaLabel;
   $('bio').innerHTML='<span>'+t('Никита Баринов','Nikita Barinov')+'</span> · <span class="role">'+t('Моя роль','My role')+'</span>'+ico('arrow');
   $('bio').title=t('Моя роль и критерии выбора','My role and selection criteria');
   $('disclosure').innerHTML='<span>'+t('Симуляция','Simulation')+' · </span>'+t('Без реальных выплат','No real payments');
@@ -859,8 +1404,8 @@ function stageFour(){
     '<div class="scoreLabel">'+label+'</div><dl class="scores">'+scores.map(([k,n])=>'<div><dt>'+k+'</dt><dd>'+count(n)+'</dd></div>').join('')+'</dl>';
   const description=t('ИИ может подсказать оператору, на какие вопросы ответить. В отдельном тесте Gemma точно определила темы во всех '+a.n+' сообщениях, а доработанный словарь — в '+a.expanded+'.',
     'I’d use AI to flag questions for the agent to answer. In a separate test, Gemma identified the right topics in all '+a.n+' messages. The revised keyword rules got '+a.expanded+' right.');
-  const note=t('Модель выбирала из четырёх заданных тем. Я менял формулировки в '+a.base+' вымышленных заявках. Время на ответ не измерял.',
-    'The model chose from four topics. I reworded '+a.base+' simulated requests in Russian. I didn’t measure how long agents took to reply.');
+  const note=t('Из '+a.base+' вымышленных заявок получилось '+a.n+' разных текстов. Модель выбирала из четырёх тем. Время ответа оператора я не измерял.',
+    'I tested '+a.n+' distinct messages based on '+a.base+' simulated requests in Russian. The model chose from four topics. I didn’t measure how long agents took to reply.');
   return '<div class="intro"><h1 tabindex="-1">'+t('Где помог '+marked('ИИ?'),'Where did '+marked('AI help?'))+'</h1><p class="lead">'+description+'</p><p class="aside">'+note+'</p>'+
     '<a id="topicLink" href="#questions" data-op="topics" aria-haspopup="dialog">'+t('Сравнение и ограничения','Results and limitations')+ico('arrow')+'</a></div>'+
     '<div class="controls">'+action(t('Моя роль','My role'),'role',t('Сначала','Restart'),'reset')+'</div>'+
@@ -878,7 +1423,7 @@ function render(focus=false){
   $('stage').className='scene s'+step;
   $('stage').innerHTML=[stageOne,stageTwo,stageThree,stageFour][step-1]();
   if(step===3)setConclusion();
-  if(location.protocol==='file:')document.getElementById('home').href=lang==='en'?'../en.html':'../index.html';
+  document.getElementById('home').href=lang==='en'?'../en.html':location.protocol==='file:'?'../index.html':'../';
   if(step===4){
     const link=document.createElement('a');
     link.id='next-project';
@@ -889,6 +1434,7 @@ function render(focus=false){
     link.insertAdjacentHTML('beforeend','<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17M13 5l7 7-7 7"/></svg>');
     document.querySelector('#stage .controls').append(link);
   }
+  Portfolio.finish(lang,step===4);
   if(focus){window.scrollTo(0,0);document.querySelector('h1').focus({preventScroll:true})}
 }
 function showFirstExample(){
@@ -923,7 +1469,7 @@ function init(){
     else if(e.key==='ArrowLeft'&&step>1)move(step-1);
   });
   setUpReader();restoreAddress();
-  window.addEventListener('hashchange',restoreAddress);
+  Portfolio.onAddress(restoreAddress);
 }
 
 const DIALOG=$('reader');
@@ -1249,6 +1795,7 @@ function loadTab(which,reset=true){
  if(reset)$('more').scrollTop=0;
 }
 function openData(which,example){
+  Portfolio.beforeDetails();
  $('modalHeading').textContent=t('Данные и методика','Data & methods');
  $('tabs').ariaLabel=t('Раздел исследования','Study section');
  $('close').innerHTML=ico('cross');$('close').ariaLabel=t('Закрыть','Close');
@@ -1276,7 +1823,7 @@ function refreshData(focusSelector){
  more.querySelector(focusSelector)?.focus({preventScroll:true});
 }
 function setUpReader(){
- DIALOG.addEventListener('close',()=>{if(!DIALOG.open)syncAddress('')});
+ DIALOG.addEventListener('close',()=>Portfolio.readerClosed(syncAddress));
  $('close').onclick=()=>DIALOG.close();
  DIALOG.addEventListener('click',e=>{if(e.target===DIALOG)DIALOG.close()});
  $('tabs').onclick=e=>{const k=e.target.closest('button')?.dataset.tab;if(k){loadTab(k);$('tabs').querySelector('[aria-pressed=true]').focus()}};
@@ -1298,4 +1845,5 @@ function setUpReader(){
 }
 
 init();
-</script></body></html>
+</script><script>Portfolio.mount();</script>
+</body></html>
