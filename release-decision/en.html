@@ -4,22 +4,22 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline';style-src 'unsafe-inline';font-src data:;img-src data:;connect-src 'none';object-src 'none';base-uri 'none';form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#f8f6ef"><meta name="color-scheme" content="light">
-<title>Release Decision · Nikita Barinov</title>
+<title>B2B Website Relaunch · Nikita Barinov</title>
 <meta name="author" content="Nikita Barinov">
-<meta name="description" content="I led a B2B website redesign and migration to WordPress. We launched the key pages on schedule and the full site before the client’s event.">
+<meta name="description" content="A power bank rental company wanted to attract new business partners. I led the website redesign and migration to WordPress, coordinating the designers and developer. The client and I agreed on a two-stage launch. The main pages went live on schedule and the full site followed before the client’s event.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
-<meta property="og:title" content="Release Decision · Nikita Barinov">
-<meta property="og:description" content="I led a B2B website redesign and migration to WordPress. We launched the key pages on schedule and the full site before the client’s event.">
+<meta property="og:title" content="B2B Website Relaunch · Nikita Barinov">
+<meta property="og:description" content="A power bank rental company wanted to attract new business partners. I led the website redesign and migration to WordPress, coordinating the designers and developer. The client and I agreed on a two-stage launch. The main pages went live on schedule and the full site followed before the client’s event.">
 <link rel="canonical" href="https://nik132barinov.github.io/release-decision/en.html">
 <link rel="alternate" hreflang="ru" href="https://nik132barinov.github.io/release-decision/">
 <link rel="alternate" hreflang="en" href="https://nik132barinov.github.io/release-decision/en.html">
 <link rel="alternate" hreflang="x-default" href="https://nik132barinov.github.io/release-decision/">
 <meta property="og:url" content="https://nik132barinov.github.io/release-decision/en.html"><meta property="og:image" content="https://nik132barinov.github.io/release-decision/release-en.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Release Decision · Nikita Barinov"><meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://nik132barinov.github.io/release-decision/release-en.png"><meta name="twitter:image:alt" content="Release Decision · Nikita Barinov">
-<meta name="twitter:title" content="Release Decision · Nikita Barinov"><meta name="twitter:description" content="I led a B2B website redesign and migration to WordPress. We launched the key pages on schedule and the full site before the client’s event.">
+<meta property="og:image:alt" content="B2B Website Relaunch · Nikita Barinov"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://nik132barinov.github.io/release-decision/release-en.png"><meta name="twitter:image:alt" content="B2B Website Relaunch · Nikita Barinov">
+<meta name="twitter:title" content="B2B Website Relaunch · Nikita Barinov"><meta name="twitter:description" content="A power bank rental company wanted to attract new business partners. I led the website redesign and migration to WordPress, coordinating the designers and developer. The client and I agreed on a two-stage launch. The main pages went live on schedule and the full site followed before the client’s event.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23103722'/%3E%3Cpath fill='none' stroke='%23f8f6ef' stroke-width='4' d='M13 16h38v35H13zM14 26h36M23 10v12M41 10v12M19 33h14M31 42h14'/%3E%3C/svg%3E">
 <style>/* Offline typefaces for Payout Lab
 
@@ -375,6 +375,7 @@ select{max-width:100%}
 .options button[aria-pressed=true]{color:white;background:var(--green);border-color:var(--green)}
 .equation,.log{font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
 .equation{padding:14px;background:#e8ebe1;border-radius:6px;line-height:1.6}
+.equation+.equation{margin-top:8px}
 .log{font:14px/1.5 Consolas,monospace;margin:7px 0}
 table{width:100%;font-size:15px;border-spacing:0;border-collapse:collapse;font-variant-numeric:tabular-nums;margin:16px 0}
 th,td{text-align:right;border-bottom:1px solid #c7cac0;padding:13px 10px 13px 0;line-height:1.29}
@@ -387,6 +388,7 @@ td:last-child,th:last-child{padding-right:0}
 details{border-bottom:1px solid #c7cac0}summary{cursor:pointer;padding:15px 0;font-weight:600;list-style:none;padding-right:24px;position:relative}summary::-webkit-details-marker{display:none}
 summary:after{content:'+';position:absolute;right:0;top:.44em;font-size:21px;font-weight:450}
 details[open] summary:after{content:'−'}
+#more details{scroll-margin-top:9px}#more summary:focus-visible{outline-offset:0}#more details[open]>.fold{padding-top:6px}
 .fold{padding-bottom:12px}.fold p:first-child{margin-top:0!important}
 .link.inline{gap:9px;margin-top:22px}
 .sources{display:flex;flex-wrap:wrap;gap:15px;font-size:14px}
@@ -580,6 +582,41 @@ html[lang=en] .s1 h1{font-size:min(6.25em,5vw)}
 @media(min-width:761px) and (max-height:650px){
  html[lang=en] .s1 h1{font-size:min(4.9vw,42px)}
 }
+.scene:is(.s1,.s2,.s3,.s4) ~ #trail{grid-template-columns:repeat(4,minmax(0,1fr))}
+.s4 h1{font-size:7.6em;margin-bottom:.38em}
+.s4 .controls{margin-top:1.55em}
+.s4 .paper{padding-bottom:2em}
+.s4 blockquote{margin:.75em 0 .58em;font:650 2.64em/1.26 var(--serif,'Playfair Display',Georgia,serif);letter-spacing:-.03em}
+.s4 .found{font-size:1.94em;line-height:1.38;color:#38483d;letter-spacing:-.018em}
+.scoreLabel{margin-top:1.05em;padding-top:.82em;border-top:1px dashed #898d82;font-size:1.68em;color:#484f46}
+.scores{margin:.35em 0 0;font-size:2em;line-height:1.32;letter-spacing:-.025em}
+.scores div{display:flex;align-items:baseline;gap:.65em;padding:.33em 0;border-bottom:1px solid #d5d5c9}
+.scores dd{margin:0 0 0 auto;white-space:nowrap;font-weight:600;font-variant-numeric:tabular-nums}
+.scores div:last-child{font-weight:680;color:#124723;border:0}
+.scores div:last-child dd{font-weight:730;background:linear-gradient(transparent 65%,#d0e7bb 65%)}
+.s4 #topicLink:not([hidden]){font-size:max(15px,1.58em);color:var(--green);margin-top:.34em;letter-spacing:-.017em}
+@media(max-width:760px){
+ .scene:is(.s1,.s2,.s3,.s4) ~ #trail{gap:.7em}
+ .s4 h1{font-size:clamp(33px,10.6vw,57px);margin-bottom:.35em}
+ html[lang=en] .s4 h1{font-size:clamp(30px,9vw,54px)}
+ .s4 .lead{font-size:clamp(15px,4vw,20px)}
+ .s4 .aside{font-size:clamp(13px,3.55vw,16px);line-height:1.34}
+ .s4 .paper{padding:1.8em 2.25em 1.65em}
+ .s4 .paperTop{font-size:2.05em;gap:.4em;padding-bottom:.5em}
+ .s4 blockquote{font-size:2.38em;margin:.55em 0 .45em}
+ .s4 .shadow{margin-top:2.1em;margin-bottom:.6em}
+ .s4 .found{font-size:max(13px,1.94em)}
+ .s4 .scoreLabel{font-size:max(12px,1.68em);margin-top:.65em;padding-top:.5em}
+ .s4 .scores{font-size:max(13px,1.93em)}
+ .s4 .scores div{padding:.25em 0}
+ .s4 .controls{margin-top:1.75em}
+ .s4 .actions{gap:1.6em;flex-wrap:nowrap}
+ .s4 .actions .link{min-height:44px}
+ .s4 #topicLink:not([hidden]){font-size:14px;min-height:30px}
+ .s4 ~ #trail{padding-bottom:1.45em}
+}
+@media(min-width:761px) and (max-height:800px){.s4.scene{padding-block:2.2em}}
+
 
 /* Payout Lab shell, type, palette and paper. */
 #reader{width:min(900px,93%);height:min(84svh,780px)}
@@ -869,10 +906,35 @@ header #all-projects {
 @media(max-height:700px) and (max-width:560px){
   #space header{height:55px}
 }
+/* Short names for narrow headers. Full case names remain in titles and accessible labels. */
+#brand .shortTitle{display:none}
+@media(max-width:1050px){
+  #brand .longTitle{display:none}
+  #brand .shortTitle{display:inline}
+}
+@media(max-width:400px){
+  #space header #brand .word{font-size:clamp(13px,4vw,16px)}
+}
+@media(max-width:349px){
+  #space header #brand .word{font-size:12.5px}
+  #space header #home{padding-right:7px;margin-right:6px}
+}
+#space #next-project{display:flex;align-items:center;gap:.45em;width:fit-content;margin-top:.7em;
+  font:570 clamp(14px,1.22vw,18px)/1.32 Inter,Arial,sans-serif;color:var(--green,#123d20);
+  text-decoration:underline;text-underline-offset:.2em;letter-spacing:-.02em;min-height:40px}
+#next-project svg{width:1.2em;height:1.2em;flex:none}
+#space #next-project:hover{color:#aa351b}
+#next-project:focus-visible{outline:3px solid #ba421e;outline-offset:3px}
+#reader #more .reach{margin:1em 0 0;padding-top:.45em;border-block:1px solid #bbbdb3}
+@media(max-width:760px){#space #next-project{margin:.5em auto 0;justify-content:center;text-align:center}}
+@media(max-width:359px){#space #next-project{font-size:13px;letter-spacing:-.03em}}
+@media(max-width:335px){#space #next-project{font-size:12.5px}}
+
+
 </style></head>
 <body data-format="site">
 <div id="space">
-<header><div class="inline"><a class="nb" id="home" href="../en.html">NB</a><button type="button" class="inline" id="brand"><span class="word">Release Decision</span></button></div><a id="all-projects" href="../en.html"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17M13 5l7 7-7 7"/></svg><span>All projects</span></a>
+<header><div class="inline"><a class="nb" id="home" href="../en.html">NB</a><button type="button" class="inline" id="brand"><span class="word">B2B Website Relaunch</span></button></div><a id="all-projects" href="../en.html"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17M13 5l7 7-7 7"/></svg><span>All projects</span></a>
 <div class="toptools"><button id="open" class="inline" aria-haspopup="dialog"></button><div id="langs"><button id="ru" lang="ru" aria-label="Русский">RU</button><span aria-hidden="true">/</span><button id="en" lang="en" aria-label="English">EN</button></div></div></header>
 <main id="stage" class="scene"></main>
 <nav id="trail"></nav>
@@ -1072,8 +1134,10 @@ function stationDrawing(){return productIllustration.station();}
 
 'use strict';
 const $=id=>document.getElementById(id);
-const onSite=document.body.dataset.format==='site'&&/^https?:$/.test(location.protocol);
-let lang=document.documentElement.lang;
+const portfolio=document.body.dataset.format==='site';
+const onSite=portfolio&&/^https?:$/.test(location.protocol);
+const fileLanguage=document.documentElement.lang;
+let lang=fileLanguage;
 let view='intro',plan='',mobileDemo=false;
 const t=(ru,en)=>lang==='en'?en:ru;
 const icons={
@@ -1100,11 +1164,47 @@ const ring=s=>'<span class="marked">'+s+'<svg viewBox="0 0 238 85" preserveAspec
 const author=()=>t('Никита Баринов','Nikita Barinov');
 const role=()=>t('Руководитель ИТ-проектов','IT Project Manager');
 const steps=()=>[t('Проект','The project'),t('Проверка','Review'),t('Запрос','Request'),t('Итоги','Outcome')];
-function syncAddress(fragment=''){
-  if(!onSite)return;
-  const url=new URL(t('./','en.html'),location.href);
-  url.hash=fragment;url.search=location.search;
-  if(url.href!==location.href)history.replaceState(null,'',url);
+// The two hypothetical choices have distinct links. The actual launch has one outcome.
+const angles=['request','request-top','request-side'];
+function sceneAddress(){
+  if(view==='review')return mobileDemo?'review-mobile':'review';
+  if(view==='choice')return angles[camera];
+  if(view==='outcome')return plan;
+  return view==='facts'?'outcome':'';
+}
+function syncAddress(tab=''){
+  if(!onSite&&location.protocol!=='file:')return;
+  const url=onSite?new URL(t('./','en.html'),location.href):new URL(location.href);
+  url.search=location.search;
+  const locale=location.protocol==='file:'&&lang!==fileLanguage?lang:'';
+  url.hash=[locale,sceneAddress(),tab].filter(Boolean).join('/');
+  // Keep the branch for returning from the shared outcome in this tab, including on reload.
+  const release={plan,camera,mobileDemo};
+  history.replaceState({...history.state,release},'',url);
+}
+function readAddress(){
+  const path=location.hash.slice(1).toLowerCase().split('/');
+  if(onSite)lang=location.pathname.endsWith('/en.html')?'en':'ru';
+  else lang=['ru','en'].includes(path[0])?path.shift():fileLanguage;
+  const tab=['scenario','method','compare'].includes(path.at(-1))?path.pop():'';
+  const scene=path.join('/');
+  const saved=history.state?.release;
+  mobileDemo=saved?.mobileDemo===true;
+  camera=Number.isInteger(saved?.camera)&&angles[saved.camera]?saved.camera:0;
+  plan=['images','models'].includes(saved?.plan)?saved.plan:'';
+  if(scene==='review'||scene==='review-mobile'){
+    view='review';mobileDemo=scene==='review-mobile';
+  }else if(angles.includes(scene)){
+    view='choice';camera=angles.indexOf(scene);plan='';
+  }else if(scene==='images'||scene==='models'){
+    view='outcome';plan=scene;
+  }else if(scene==='outcome'){
+    view='facts';
+  }else{
+    view='intro';plan='';camera=0;mobileDemo=false;
+  }
+  if($('reader').open&&!tab)$('reader').close();
+  render(false,tab);
 }
 function outer(){
   const n=view==='intro'?1:view==='review'?2:view==='facts'?4:3;
@@ -1112,19 +1212,24 @@ function outer(){
   const projectsLink=document.getElementById('all-projects');
   projectsLink.setAttribute('href', '../'+(lang==='en'?'en.html':''));
   projectsLink.querySelector('span').textContent=lang==='en'?'All projects':'Все проекты';
-  document.title='Release Decision · '+author()+' · '+t('Перезапуск B2B-сайта','B2B website relaunch');
+  const headerName=document.querySelector('#brand .word');
+  headerName.innerHTML='<span class="longTitle"></span><span class="shortTitle"></span>';
+  headerName.firstElementChild.textContent=({"ru": "Перезапуск B2B-сайта", "en": "B2B Website Relaunch"})[lang];
+  headerName.lastElementChild.textContent=({"ru": "Перезапуск сайта", "en": "Site relaunch"})[lang];
+  if(location.protocol==='file:' && lang==='ru')projectsLink.href='../index.html';
+  const projectTitle=t('Перезапуск B2B-сайта','B2B Website Relaunch');
+  document.title=projectTitle+' · '+author();
   for(const key of ['ru','en'])$(key).setAttribute('aria-pressed',String(lang===key));
-  $('home').title=$('home').ariaLabel=onSite?t('К портфолио','Back to portfolio'):t('Сначала','Start over');
+  $('home').title=$('home').ariaLabel=portfolio?t('К портфолио','Back to portfolio'):t('Сначала','Start over');
   $('home').href=onSite?t('../','../en.html'):'#';
-  $('brand').ariaLabel=t('Release Decision, начать сначала','Release Decision, start over');
-  const moreLabel=t('О кейсе','Case notes');
+  $('brand').ariaLabel=projectTitle+t(', начать сначала',', start over');
+  const moreLabel=t('О кейсе','About this case');
   $('open').innerHTML=ico('book')+'<span>'+moreLabel+'</span>';
   $('open').title=$('open').ariaLabel=moreLabel;
   $('trail').ariaLabel=t('Шаги кейса','Case steps');
   $('trail').innerHTML=steps().map((s,i)=>'<button data-step="'+(i+1)+'" '+(i+1===n?'aria-current="step"':'')+'><span>0'+(i+1)+'</span><b>'+s+'</b><i></i></button>').join('');
   $('bio').innerHTML='<span>'+author()+'</span> · <span class="role">'+t('Моя роль','My role')+'</span>'+ico('arrow');
-  $('disclosure').textContent=(view==='intro'||view==='review')?t('Реальный проект · Эскиз для примера','Client project · Illustrative mock-up'):view==='facts'?t('Реальный проект','Client project'):t('Реконструкция','Illustrative scenario');
-  syncAddress();
+  $('disclosure').textContent=(view==='intro'||view==='review')?t('Проект для клиента · Пример макета','Client project · Sample mock-up'):view==='facts'?t('Проект для клиента','Client project'):t('Возможный сценарий','Possible scenario');
 }
 function paper(label,body,icon='calendar'){
   const n=view==='intro'?1:view==='review'?2:view==='facts'?4:3;
@@ -1150,51 +1255,52 @@ function siteSketch(review=false){
   const nav=t(['Каталог','О компании','Контакты'],['Products','About us','Contact']);
   const mock='<div class="sitePreview '+(review&&mobileDemo?'phone':'')+'" id="sitePreview" role="img" aria-label="'+t('Пример страницы с предложением для бизнеса и станцией выдачи пауэрбанков','Example page showing a rental station and the offer for businesses')+'"><div class="siteBar"><svg viewBox="0 0 34 32" width="32" height="32"><path fill="currentColor" d="M5 2h13L8 18h8L9 30H5Q1 30 1 26V6Q1 2 5 2Zm24 28H16l10-17h-8l7-11h4q4 0 4 4v20q0 4-4 4Z"/></svg>'+nav.map(n=>'<span>'+n+'</span>').join('')+'</div>'+
     '<div class="siteBody"><div class="siteText"><span>'+t('Станции для бизнеса','For businesses')+'</span><strong>'+t('Пауэрбанки в аренду','Power bank rental')+'</strong><div class="siteRule"></div></div><div class="device">'+stationDrawing()+'</div></div></div>';
-  const foot='<div class="paperFoot">'+ico('tick')+'<span>'+t('Обновили логотип и дизайн, перенесли сайт на WordPress и настроили SEO','We redesigned the site and logo, moved to WordPress and set up SEO')+'</span></div>';
+  const foot='<div class="paperFoot">'+ico('tick')+'<span>'+t('Обновили логотип и дизайн, перенесли сайт на WordPress и подготовили страницы для поисковых систем','We redesigned the site and logo, moved to WordPress and optimised the pages for search engines')+'</span></div>';
   if(!review)return paper(t('Эскиз сайта','Website mock-up'),mock+foot,'browser');
   const controls='<div class="deviceTabs" role="group" aria-label="'+t('Размер экрана','Screen size')+'">'+
     ['desktop','phone'].map((type,i)=>'<button data-device="'+type+'" aria-pressed="'+(Boolean(i)===mobileDemo)+'" aria-controls="sitePreview">'+ico(type)+t(['Компьютер','Телефон'],['Desktop','Mobile'])[i]+'</button>').join('')+'</div>';
-  return paper(t('Проверка вёрстки','Layout review'),mock+controls,'browser');
+  return paper(t('Как выглядит сайт','Desktop and mobile'),mock+controls,'browser');
 }
 function intro(){
   const title=t('Перезапуск<br>'+mark('B2B-сайта'),'A B2B website<br>'+mark('relaunch'));
-  const lead=t('Сервис аренды пауэрбанков хотел привлечь новых партнёров и заслужить их доверие. Я возглавил международную команду, выбрал разделы для первого запуска и согласовал план с руководством.',
-    'A power bank rental company wanted to win over new partners. I led the international team, chose which pages to launch first and secured management’s approval.');
+  const lead=t('Сервис аренды пауэрбанков искал партнёров для установки станций. Для первого запуска я выбрал главную страницу, каталог и контакты. План согласовал с руководством.',
+    'A power bank rental company wanted more venues to host its stations. I chose the home page, catalogue and contact page for the first release. Management approved the plan.');
   return head(title,lead,author()+' · '+role())+'<div class="controls">'+actions(t('Как я вёл проект','Explore the project'),t('К итогам','See results'),'jumpFacts')+tip()+'</div>'+siteSketch();
 }
 function reviewText(){
   return mobileDemo?
-    t('На телефоне мы проверили несколько языковых версий сайта, сверили вёрстку с макетами и отметили, что нужно поправить.',
+    t('На телефоне мы сверили страницы на нескольких языках с макетами и отметили, что нужно исправить.',
       'We checked several language versions against the mobile designs and flagged issues for the developer.'):
-    t('Сравнивали баннеры и проверяли, легко ли найти каталог и контакты.',
+    t('Мы сравнили баннеры и проверили, легко ли найти каталог и контакты.',
       'We compared banners and checked how easily visitors could find products and contact details.');
 }
 function review(){
   const title=t('Что видно<br>'+mark('сразу?'),'What do you<br>see '+mark('first?'));
-  const lead=t('Владелец бизнеса должен был сразу понять, какая станция ему подойдёт. Я обсуждал макеты с заказчиком и ставил задачи разработчику.',
-    'Could business owners find the right station for their venue? I reviewed the designs with the client and briefed the developer.');
-  return head(title,lead,t('Приёмка сайта','Design review'),'<p id="reviewText" class="advice" role="status">'+reviewText()+'</p>')+
+  const lead=t('Сможет ли владелец бизнеса быстро выбрать станцию и связаться с компанией? Я обсуждал макеты с заказчиком и ставил задачи разработчику.',
+    'Could business owners find the right station and get in touch? I reviewed the designs with the client and briefed the developer.');
+  return head(title,lead,t('Проверка перед запуском','Before launch'),'<p id="reviewText" class="advice" role="status">'+reviewText()+'</p>')+
     '<div class="controls">'+actions(t('Запрос на 3D','The 3D request'),t('Моя роль','My role'),'showRole')+'</div>'+siteSketch(true);
 }
 function choice(){
   const title=t('Что нужно<br>'+mark('заказчику?'),'What did the<br>client '+mark('need?'));
-  const lead=t('Заказчик попросил заменить изображения в каталоге 3D-моделями. Мы рисковали не успеть запустить сайт до мероприятия.',
+  const lead=t('Заказчик попросил заменить изображения в каталоге 3D-моделями. На это требовалось время, а сайт нужно было запустить до мероприятия.',
     'The client wanted 3D models in place of catalogue images. Could we still launch before their event?');
   const options=t([
     ['Изображения для каталога','Достаточно одного ракурса, если виден объём.'],
-    ['Файлы 3D-моделей','Клиент сможет сам выбирать ракурсы.']
+    ['Файлы 3D-моделей','Заказчик сможет сам менять ракурс.']
   ],[
     ['Catalogue images','One view is enough if it shows depth.'],
     ['Reusable 3D models','The client can choose new angles later.']
   ]);
   const buttons=['images','models'].map((key,i)=>'<button data-plan="'+key+'"><span class="idx">'+'AB'[i]+'</span><span class="planName">'+options[i][0]+'<small>'+options[i][1]+'</small></span>'+ico('arrow')+'</button>').join('');
-  return head(title,lead,t('Изменение требований · Два сценария','Scope change · Two scenarios'))+
+  return head(title,lead,t('Новый запрос · Два варианта','A new request · Two options'))+
     '<div class="controls"><div class="choices">'+buttons+'</div></div>'+comparison();
 }
 function requirement(){
+  // Avoid a native jump to a radio button on direct #images and #models links.
   const labels=t(['Изображения','3D-модели'],['Images','3D models']);
   return '<fieldset class="need"><legend>'+t('Сравнить варианты','Compare options')+'</legend><div class="needOptions">'+['images','models'].map((key,i)=>
-    '<label for="'+key+'"><input type="radio" name="brief" id="'+key+'" value="'+key+'" '+(key===plan?'checked':'')+'><span>'+labels[i]+'</span></label>').join('')+'</div></fieldset>';
+    '<label for="brief-'+key+'"><input type="radio" name="brief" id="brief-'+key+'" value="'+key+'" '+(key===plan?'checked':'')+'><span>'+labels[i]+'</span></label>').join('')+'</div></fieldset>';
 }
 // These branches explain the decision. Neither changes the record of the launch.
 function optionText(){
@@ -1203,22 +1309,22 @@ function optionText(){
     lead:t('Сначала нужно понять, сколько моделей потребуется и насколько детальными они должны быть.',
       'How many models does the client need, and how detailed should they be?'),
     advice:t('Я бы уточнил у заказчика приоритеты, а у подрядчиков — сроки.',
-      'I’d ask the client to set priorities and the contractors to estimate the work.'),
+      'I’d ask which models the client needs first and how long the contractors need for each one.'),
     label:t('Вариант B · 3D-модели','Option B · 3D models'),
     lines:t([['С заказчиком','Выбрать модели для запуска'],['С подрядчиками','Оценить сроки по каждой модели']],
-      [['With the client','Prioritise the models'],['With the contractors','Estimate time per model']]),
-    foot:t('Пока рано обещать все модели к запуску','Confirm timing before committing')
+      [['With the client','Choose models for launch'],['With the contractors','Estimate how long each will take']]),
+    foot:t('Пока рано обещать все модели к запуску','It’s too soon to promise all models for launch')
   };
   return {
     title:t('Доработать<br>'+mark('изображения'),'Refine the<br>'+mark('images')),
     lead:t('Если товар показывают с одного ракурса, можно доработать готовое изображение.',
-      'One angle is enough, so we can adapt the existing images.'),
+      'If one angle is enough, we can adapt the existing images.'),
     advice:t('Сначала я бы согласовал с заказчиком один образец.',
       'I’d ask the client to approve one sample first.'),
     label:t('Вариант A · Изображения','Option A · Images'),
     lines:t([['К мероприятию','Доработать изображения для сайта'],['По отдельному запросу','Создать 3D-модели']],
       [['For the event','Revise the images'],['On request','Create the 3D models']]),
-    foot:t('Можно запустить сайт без готовых моделей','Launch without waiting for models')
+    foot:t('Можно запустить сайт, не дожидаясь моделей','Launch without waiting for models')
   };
 }
 function rows(lines,classes,icons){
@@ -1237,20 +1343,33 @@ function outcome(){
 }
 function facts(){
   const title=t('До мероприятия<br>запустили '+mark('весь сайт'),'The full site went<br>live '+mark('before the event'));
-  const text=t('Заказчик попросил 3D-модели. Я договорился с ним, что к запуску мы придадим объём изображениям товаров. Сами модели можно было заказать за отдельную плату.',
-    'The client asked for 3D models. I negotiated a compromise. We’d give the product images a 3D look for launch. The client could order the models separately for an extra fee.');
-  const dates=t([['Первый этап','В первоначальный срок открыли главную страницу, каталог и контакты'],['Полный запуск','Добавили остальные разделы и обновили изображения товаров']],
-    [['Initial release','The home page, catalogue and contact page went live on schedule'],['Full launch','We published the remaining pages and updated the product images']]);
+  const text=t('Заказчик попросил 3D-модели. Мы с ним договорились доработать изображения в каталоге, чтобы товары выглядели объёмными. Сами модели он мог заказать за отдельную плату.',
+    'When the client asked for 3D models, we agreed to give the catalogue images a 3D look for launch. They could commission the models separately for an extra fee.');
+  const dates=t([['Первый этап','Открыли главную страницу, каталог и контакты в срок'],['Полный запуск','Добавили остальные разделы и обновили изображения товаров']],
+    [['First stage','The home page, catalogue and contact page went live on schedule'],['Full launch','We published the remaining pages and updated the product images']]);
   const body=rows(dates,'factsList',['tick','tick'])+
     '<div class="paperFoot">'+ico('flag')+'<span>'+t('Перезапуск прошёл без критичных простоев','No major downtime during the relaunch')+'</span></div>';
   return head(title,text,t('Результат проекта','Project outcome'))+
-    '<div class="controls">'+actions(t('Моя роль','My role'),t('Сначала','Start over'),'restart')+'</div>'+paper(t('Два этапа запуска','Release timeline'),body,'list');
+    '<div class="controls">'+actions(t('Моя роль','My role'),t('Сначала','Start over'),'restart')+'</div>'+paper(t('Два этапа запуска','Two launch stages'),body,'list');
 }
-function render(focus=true){
+function render(focus=true,tab=''){
   outer();
   const stage=$('stage');
   stage.dataset.view=view;stage.dataset.plan=plan;
   stage.innerHTML=({intro,review,choice,outcome,facts})[view]();
+  if(location.protocol==='file:')document.getElementById('home').href=lang==='en'?'../en.html':'../index.html';
+  if(view==='facts'){
+    const link=document.createElement('a');
+    link.id='next-project';
+    link.href='../crm-handoff/'+(lang==='en'?'en.html':location.protocol==='file:'?'index.html':'');
+    const label=lang==='en'?'Next project':'Следующий проект';
+    link.textContent=label+' · '+({"ru": "Заявки в CRM", "en": "CRM lead routing"})[lang];
+    link.setAttribute('aria-label',link.textContent);
+    link.insertAdjacentHTML('beforeend','<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17M13 5l7 7-7 7"/></svg>');
+    document.querySelector('#stage .controls').append(link);
+  }
+  if(tab)openNotes(tab);
+  else syncAddress();
   if(focus){window.scrollTo(0,0);stage.querySelector('h1').focus({preventScroll:true})}
 }
 function move(next){
@@ -1264,12 +1383,11 @@ function step(n){
   else move(['intro','review','choice','facts'][n-1]);
 }
 function init(){
-  const fragment=location.hash.slice(1);
-  $('home').onclick=e=>{if(!onSite){e.preventDefault();move('intro')}};
+  $('home').onclick=e=>{if(document.body.dataset.format!=='site'){e.preventDefault();move('intro')}};
   $('brand').onclick=()=>move('intro');
   $('langs').onclick=e=>{
     if(!['ru','en'].includes(e.target.id)||e.target.id===lang)return;
-    lang=e.target.id;render(false);
+    lang=e.target.id;render(false,$('reader').open?$('more').dataset.section:'');
   };
   $('open').onclick=()=>openNotes('scenario');
   $('bio').onclick=()=>openNotes('method');
@@ -1284,6 +1402,7 @@ function init(){
       stage.querySelector('.lead').textContent=copy.lead;
       $('advice').textContent=copy.advice;
       stage.querySelector('.shadow').outerHTML=optionPaper(copy);
+      syncAddress();
     }
   };
   // Moving the next screen underneath a stationary pointer must not suggest a choice.
@@ -1304,6 +1423,7 @@ function init(){
       $('sitePreview').classList.toggle('phone',mobileDemo);
       $('reviewText').textContent=reviewText();
       $('stage').querySelectorAll('[data-device]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+      syncAddress();
       return;
     }
     if(b.id==='showRole'){openNotes('method');return}
@@ -1311,6 +1431,7 @@ function init(){
       camera=(camera+1)%views.length;
       $('modelView').innerHTML=partDrawing(true,camera);
       $('angle').innerHTML=angleIndicator();
+      syncAddress();
       return;
     }
     if(b.dataset.plan){plan=b.dataset.plan;move('outcome');return}
@@ -1331,8 +1452,9 @@ function init(){
     const dest=seq[seq.indexOf(view)+delta];
     if(delta&&dest){e.preventDefault();move(dest)}
   });
-  setupNotes();render(false);
-  if(['scenario','method','compare'].includes(fragment))openNotes(fragment);
+  setupNotes();
+  window.addEventListener('hashchange',readAddress);
+  readAddress();
 }
 
 function paragraphs(rows){
@@ -1340,28 +1462,30 @@ function paragraphs(rows){
 }
 function roleNotes(){
   const rows=t([
-    ['Июль — ноябрь 2023 года','Я вёл переговоры с заказчиком и координировал работу дизайнеров и разработчика. Для первого запуска выбрал главную страницу, каталог и контакты. Блог и раздел «О нас» оставил на второй этап. План согласовал с руководством.'],
-    ['От макетов до разработки','Я ставил задачи дизайнерам, принимал макеты и показывал их заказчику. Обсуждал с ним замечания и вместе с дизайнерами решал, что изменить. Затем готовил для разработчика задание на перенос сайта на WordPress и при необходимости описывал отдельные блоки страниц.'],
-    ['Что проверяли','Какой баннер яснее объясняет услугу? Легко ли найти подходящую станцию и связаться с компанией? Мы также сверяли вёрстку с макетами на компьютере и телефоне и проверяли несколько языковых версий.'],
-    ['Подготовка к SEO','Пока заказчик готовил тексты, я предложил включить в задание для разработчика черновые заголовки и описания страниц. Так мы могли раньше начать работу над SEO.']
+    ['Июль — ноябрь 2023 года','Я выбрал разделы для первого запуска и согласовал план с руководством. Главную страницу, каталог и контакты мы открыли в срок. Блог и раздел «О нас» добавили на втором этапе. Весь сайт запустили до мероприятия заказчика.'],
+    ['От макетов до разработки','Я вёл переговоры с заказчиком и координировал работу дизайнеров и разработчика. Ставил задачи дизайнерам, проверял макеты и показывал их заказчику. После правок подготовил задание на перенос сайта на WordPress.'],
+    ['Договорённость о 3D','Я обсудил с подрядчиками, что мы успеем сделать к запуску. С заказчиком согласовал доработку изображений для каталога. Сами 3D-модели он мог заказать за отдельную плату.'],
+    ['Что проверяли','Какой баннер лучше объясняет услугу? Легко ли найти подходящую станцию и связаться с компанией? Мы проверили несколько языковых версий и сверили сайт с макетами на компьютере и телефоне.'],
+    ['Заголовки и описания страниц','Я предложил включить черновые заголовки и описания страниц в задание для разработчика. Так мы могли начать готовить сайт для поисковых систем, пока заказчик работал над текстами.']
   ],[
-    ['July to November 2023','I was the client’s main contact and coordinated the designers and developer. I chose the home page, catalogue and contact page for the first release. The blog and About page would follow. Management approved the plan.'],
-    ['From design to development','I wrote the design briefs, reviewed mock-ups and presented them to the client. I worked through revisions with the designers, then briefed the developer on the WordPress migration, down to individual page sections where needed.'],
+    ['July to November 2023','I chose which pages to launch first and got management’s approval. We launched the home page, catalogue and contact page on schedule. The blog and About page followed. The full site was live before the client’s event.'],
+    ['From design to development','I was the client’s main contact and coordinated the designers and developer. I wrote the design briefs, reviewed the mock-ups with the client and worked through revisions with the designers. Then I wrote the brief for moving the site to WordPress.'],
+    ['The 3D request','I checked what the contractors could deliver in time. The client and I agreed to give the catalogue images a 3D look for launch. They could commission the models separately for an extra fee.'],
     ['What we checked','Which banner explained the service best? Could visitors find a suitable station and contact the company? We also checked desktop and mobile layouts against the designs and reviewed several language versions.'],
-    ['Getting started on SEO','I suggested including draft page titles and descriptions in the developer’s brief so SEO work could start while the client prepared the copy.']
+    ['Page titles and descriptions','I suggested adding draft page titles and descriptions to the developer’s brief. That way, we could start optimising pages for search while the client wrote the text.']
   ]);
-  return '<h3>'+t('Моя роль в проекте','My role in the project')+'</h3><div class="reach"><span>'+t('Связаться со мной','Get in touch')+'</span><a href="https://www.linkedin.com/in/nikita-barinov-pm/" target="_blank" rel="noopener noreferrer">LinkedIn<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a><a href="https://t.me/zatreide" target="_blank" rel="noopener noreferrer">Telegram<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a></div>'+paragraphs(rows);
+  return '<h3>'+t('Что я решил','Decisions I made')+'</h3>'+paragraphs(rows)+'<div class="reach"><span>'+t('Связаться со мной','Get in touch')+'</span><a href="https://www.linkedin.com/in/nikita-barinov-pm/" target="_blank" rel="noopener noreferrer">LinkedIn<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a><a href="https://t.me/zatreide" target="_blank" rel="noopener noreferrer">Telegram<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a></div>';
 }
 function scenarioNotes(){
   const rows=t([
-    ['Для кого мы делали сайт','Компания предлагала владельцам бизнеса установить станции, где посетители могли взять пауэрбанк напрокат. Заказчик хотел привлечь новых партнёров и заслужить их доверие. На сайте мы показали, какие станции и пауэрбанки доступны и как связаться с компанией.'],
-    ['Что изменилось','Мы обновили логотип, с нуля разработали дизайн сайта и по-новому представили услугу. Перенесли сайт на WordPress и настроили SEO.'],
-    ['Что успели к мероприятию','Когда заказчик попросил 3D-модели, я обсудил с подрядчиками, что мы успеем сделать. С заказчиком согласовал отдельный срок для доработок. До мероприятия мы запустили весь сайт с обновлёнными изображениями товаров. Изготовление самих 3D-моделей в эту договорённость не входило. Их можно было заказать за отдельную плату.'],
-    ['Что показано для примера','Эскиз сайта, логотип, станцию и пауэрбанк мы нарисовали специально для этого кейса. Два сценария показывают, как я подошёл бы к разным задачам. На экране итогов — реальная договорённость с заказчиком.']
+    ['Для кого мы делали сайт','Сервис аренды пауэрбанков хотел привлечь новых партнёров и заслужить их доверие. Владельцам бизнеса предлагали установить у себя станции, где посетители могли взять пауэрбанк напрокат. Мы показали, как выбрать станцию и связаться с компанией.'],
+    ['Что изменилось','Мы обновили логотип, с нуля разработали дизайн сайта и по-новому представили услугу. Перенесли сайт на WordPress и подготовили страницы для поисковых систем.'],
+    ['Что успели к мероприятию','Когда заказчик попросил 3D-модели, я обсудил с подрядчиками, что мы успеем сделать, и согласовал с заказчиком отдельный срок для доработок. До мероприятия мы запустили весь сайт. На изображениях в каталоге товары выглядели объёмными. Сами модели можно было заказать за отдельную плату.'],
+    ['Что показано для примера','Эскиз сайта, логотип, станцию и пауэрбанк мы нарисовали для этого примера. Два сценария показывают, как я подошёл бы к разным задачам. В итогах я рассказываю, о чём мы договорились с заказчиком.']
   ],[
-    ['Who the site was for','The company wanted to attract business owners who could host power bank rental stations at their venues. They needed to see the available stations and power banks and know how to get in touch.'],
-    ['What changed','We refreshed the logo, designed the site from scratch and changed how we presented the service. We moved the site to WordPress and set up SEO.'],
-    ['What we delivered','I checked what the contractors could deliver in time and agreed on a separate deadline for revisions with the client. We gave the product images a 3D look and launched the full site before the event. The client could commission the 3D models separately for an additional fee.'],
+    ['Who the site was for','The company wanted to attract new partners and earn their trust. Business owners could host power bank rental stations for their visitors. We showed them the available stations and power banks and how to get in touch.'],
+    ['What changed','We refreshed the logo, designed the site from scratch and changed how we presented the service. We moved the site to WordPress and optimised the pages for search engines.'],
+    ['What we delivered','When the client asked for 3D models, I checked what the contractors could deliver in time. The client and I agreed on a separate deadline for the revisions. We gave the product images a 3D look and launched the full site before the event. The client could order the models separately for an extra fee.'],
     ['About the illustrations','The mock-up, logo, station and power bank were drawn for this case study. The two scenarios show how I would approach different requirements. The outcome shows what we actually agreed with the client.']
   ]);
   return '<h3>'+t('Перезапуск сайта','The website relaunch')+'</h3>'+paragraphs(rows);
@@ -1380,7 +1504,7 @@ function compareNotes(){
 }
 function showNotes(tab){
   const sections={method:t('Моя роль','My role'),scenario:t('Проект','Project'),compare:t('Варианты','Options')};
-  $('modalHeading').textContent=t('О кейсе','Case notes');
+  $('modalHeading').textContent=tab==='method'?t('Моя роль','My role'):t('О кейсе','About this case');
   $('close').innerHTML=ico('cross');$('close').ariaLabel=t('Закрыть','Close');
   $('tabs').ariaLabel=t('Подробнее о кейсе','Case details');
   $('tabs').innerHTML=Object.entries(sections).map(([k,label])=>'<button data-tab="'+k+'" aria-pressed="'+(k===tab)+'">'+label+'</button>').join('');
@@ -1389,7 +1513,9 @@ function showNotes(tab){
   $('more').scrollTop=0;syncAddress(tab);
 }
 function openNotes(tab){
-  showNotes(tab);$('reader').showModal();$('more').scrollTop=0;
+  showNotes(tab);
+  if(!$('reader').open)$('reader').showModal();
+  $('more').scrollTop=0;
 }
 function setupNotes(){
   $('tabs').onclick=e=>{const b=e.target.closest('button[data-tab]');if(!b)return;showNotes(b.dataset.tab);$('tabs').querySelector('[aria-pressed=true]').focus()};

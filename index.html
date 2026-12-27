@@ -3,17 +3,17 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; font-src data:; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
-<meta name="theme-color" content="#f8f6ef"><title>Никита Баринов · Управление ИТ-проектами, внедрение ИИ и автоматизация</title>
+<meta name="theme-color" content="#f8f6ef"><title>Никита Баринов · Руководитель ИТ-проектов · Автоматизация процессов и внедрение ИИ</title>
 <meta name="author" content="Никита Баринов"><meta name="description" content="Три проекта Никиты Баринова. Как я проверял решения ИИ при возврате денег, руководил перезапуском B2B-сайта и автоматизировал передачу заявок в CRM.">
 <link rel="canonical" href="https://nik132barinov.github.io/"><link rel="alternate" hreflang="ru" href="https://nik132barinov.github.io/">
 <link rel="alternate" hreflang="en" href="https://nik132barinov.github.io/en.html"><link rel="alternate" hreflang="x-default" href="https://nik132barinov.github.io/">
 <meta property="og:type" content="website"><meta property="og:url" content="https://nik132barinov.github.io/">
 <meta property="og:locale" content="ru_RU"><meta property="og:site_name" content="Никита Баринов">
-<meta property="og:title" content="Никита Баринов · Управление ИТ-проектами, внедрение ИИ и автоматизация"><meta property="og:description" content="Три проекта Никиты Баринова. Как я проверял решения ИИ при возврате денег, руководил перезапуском B2B-сайта и автоматизировал передачу заявок в CRM.">
-<meta property="og:image" content="https://nik132barinov.github.io/portfolio-ru.png"><meta property="og:image:alt" content="Никита Баринов · Управление ИТ-проектами, внедрение ИИ и автоматизация">
+<meta property="og:title" content="Никита Баринов · Руководитель ИТ-проектов · Автоматизация процессов и внедрение ИИ"><meta property="og:description" content="Три проекта Никиты Баринова. Как я проверял решения ИИ при возврате денег, руководил перезапуском B2B-сайта и автоматизировал передачу заявок в CRM.">
+<meta property="og:image" content="https://nik132barinov.github.io/portfolio-ru.png"><meta property="og:image:alt" content="Никита Баринов · Руководитель ИТ-проектов · Автоматизация процессов и внедрение ИИ">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://nik132barinov.github.io/portfolio-ru.png">
-<meta name="twitter:title" content="Никита Баринов · Управление ИТ-проектами, внедрение ИИ и автоматизация"><meta name="twitter:description" content="Три проекта Никиты Баринова. Как я проверял решения ИИ при возврате денег, руководил перезапуском B2B-сайта и автоматизировал передачу заявок в CRM.">
+<meta name="twitter:title" content="Никита Баринов · Руководитель ИТ-проектов · Автоматизация процессов и внедрение ИИ"><meta name="twitter:description" content="Три проекта Никиты Баринова. Как я проверял решения ИИ при возврате денег, руководил перезапуском B2B-сайта и автоматизировал передачу заявок в CRM.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23123d20'/%3E%3Ctext x='5' y='44' font-family='Georgia' font-size='36' font-weight='700' fill='white'%3ENB%3C/text%3E%3C/svg%3E">
 <style>/* Offline typefaces for Payout Lab
 
@@ -273,13 +273,18 @@ article p{font-size:clamp(17px,1.61vw,23px);line-height:1.4;letter-spacing:-.025
 .primary:hover{color:white;background:#1a522e}
 .detail,footer a{text-decoration:underline;text-underline-offset:.2em;text-decoration-thickness:1px;gap:.22em}
 .detail svg,footer svg{width:1.1em;height:1.1em;transform:rotate(-45deg)}
-.cover{display:block;position:relative;background:var(--bg);box-shadow:0 12px 26px -8px #493d2933,0 1px 3px #362e211f;border:1px solid #c9c7bc;transform:rotate(1deg);margin-right:3px}
+/* Reserve a grid cell for the preview. The image and button share one native link. */
+article{position:relative;grid-template-areas:"copy preview"}
+article::after,.cover{grid-area:preview;margin-right:3px}
+article::after{content:"";aspect-ratio:1200/630}
+.cover{display:block;position:absolute;inset:0;block-size:fit-content;align-self:center;background:var(--bg);box-shadow:0 12px 26px -8px #493d2933,0 1px 3px #362e211f;border:1px solid #c9c7bc;transform:rotate(1deg)}
+.primary:focus-visible .cover{outline:3px solid #bb501c;outline-offset:4px}
 .cover img{display:block;width:100%;height:auto}
 .cover:before{content:'';position:absolute;top:-5%;width:18%;height:9%;left:41%;background:repeating-linear-gradient(2deg,#bdb77a19 0 1px,transparent 1px 3px),#b8b672b5;transform:rotate(-6deg)}
 footer{border-top:1px solid var(--rule);padding:10px 0 16px;font-size:14px;letter-spacing:-.01em}
 @media(prefers-reduced-motion:no-preference){
- .primary,.cover{transition:transform .18s ease,box-shadow .18s ease}
- .primary:hover{transform:translateY(-1px)}
+ .primary{transition:background .18s ease}
+ .cover{transition:transform .18s ease,box-shadow .18s ease}
  .cover:hover{transform:translateY(-3px);box-shadow:0 16px 31px -8px #493d2944}
 }
 @media(max-width:980px){
@@ -292,11 +297,11 @@ footer{border-top:1px solid var(--rule);padding:10px 0 16px;font-size:14px;lette
  .identity{padding:32px 0 27px}
  h1{font-size:clamp(32px,10.45vw,59px)}
  .identity p{font-size:clamp(17px,4.54vw,23px);line-height:1.32;max-width:26em;text-wrap:balance}
- article{grid-template-columns:100%;padding:25px 0 30px}
+ article{grid-template-columns:100%;grid-template-areas:"copy" "preview";padding:25px 0 30px}
  .info{font-size:clamp(12px,3.45vw,16px)}.info svg{margin-left:.3em}
  h2{font-size:clamp(36px,10vw,54px);margin:.39em 0}
  article p{font-size:clamp(16px,4.26vw,19px)}
- .cover{margin:34px 3px 0}
+ article::after,.cover{margin:34px 3px 0}
  .links{margin-top:21px;gap:21px;font-size:16px}
  .primary{padding:.75em 1.1em;gap:.7em}
  footer{font-size:13px;padding-block:5px 12px}
@@ -321,24 +326,72 @@ footer{border-top:1px solid var(--rule);padding:10px 0 16px;font-size:14px;lette
 .channels{gap:clamp(24px,3vw,44px);font-size:clamp(18px,1.8vw,24px)}
 @media(max-width:760px){.tools{gap:12px;font-size:14px}.tools nav{padding-left:12px}.reachLink{gap:.15em}#contact h2{font-size:clamp(30px,8.5vw,41px)}}
 @media(max-width:375px){.tools,.tools nav{gap:8px;font-size:13px}.tools nav{padding-left:9px}.reachLink svg{display:none}.brand{font-size:16px}}
+/* Portfolio 1.1 uses the same typography, with separate job and experience lines. */
+.identity p strong{font-weight:655}
+.identity p span:before{content:' · '}
+.practice{font-size:clamp(16px,1.36vw,20px);line-height:1.44;letter-spacing:-.015em;max-width:64ch;margin-top:.65em;color:#3e4840;text-wrap:pretty}
+article h2{font-size:clamp(36px,min(4.4vw,7.3vh),61px);text-wrap:balance;line-height:1.1;max-width:16em}
+html[lang=ru] article:first-of-type h2{max-width:10.4em}
+html[lang=ru] article:last-of-type h2{max-width:10em}
+.info strong,.info svg{flex:none}
+@media(max-width:980px) and (min-width:761px){.info{font-size:12px;gap:.32em}.info svg{margin-left:.22em}.links{gap:16px}.primary{padding-inline:.9em}}
+@media(max-width:760px){
+ .identity p{font-size:clamp(16px,4.35vw,22px);margin-top:1.2em}
+ .identity p strong,.identity p span{display:block}
+ .identity p strong{font-size:1.16em}.identity p span{margin-top:.2em}
+ .identity p span:before{content:none}
+ .practice{font-size:clamp(14px,3.98vw,17px)}
+ article h2{font-size:clamp(33px,9.7vw,50px)}
+ .brand b{padding-right:.45em;margin-right:.45em}
+ header{gap:10px}
+ .info{font-size:clamp(11.5px,3.26vw,15px);gap:.4em}
+}
+@media(max-width:400px){.tools,.tools nav{gap:8px;font-size:13px}.tools nav{padding-left:9px}.reachLink svg{display:none}}
+@media(max-width:358px){
+ .brand{font-size:15px}.brand b{font-size:1.3em;padding-right:.4em;margin-right:.4em}
+ .info{column-gap:.26em}.info strong{margin-right:0}.info svg{margin-left:.25em}
+ header{gap:5px}.tools,.tools nav{gap:6px}
+}
+@media(max-width:330px){.tools,.tools nav{font-size:12px}.info{font-size:11px}}
+@media(min-width:981px) and (max-height:800px){
+ .identity{padding-block:3.85vh 3.45vh}
+ .identity p{margin-top:1.04em}
+ article{padding-block:4.15vh}
+ article h2{margin-block:.29em}
+ .links{margin-top:2.9vh}
+}
+@media(min-width:761px) and (max-width:980px){
+ .identity p span{display:block;margin-top:.14em}.identity p span:before{content:none}
+}
+@media(max-width:540px){.identity{padding-block:26px 23px}.practice{line-height:1.37}}
+@media(max-width:375px) and (max-height:700px){
+ .identity{padding-block:20px 17px}
+ .practice{margin-top:.45em}
+ article{padding-top:18px}
+ article h2{margin-block:.32em}
+ .links{margin-top:16px}
+}
+
+
+
 </style></head>
 <body><header><div class="brand"><b aria-hidden="true">NB</b>Портфолио</div><div class="tools"><a class="reachLink" href="#contact">Связаться<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a><nav aria-label="Язык"><a lang="ru" href="./" aria-label="Русский" aria-current="page">RU</a> <span aria-hidden="true">/</span> <a lang="en" href="en.html" aria-label="English">EN</a></nav></div></header>
-<main><div class="identity"><h1>Никита <span>Баринов<svg aria-hidden="true" viewBox="0 0 280 30" preserveAspectRatio="none"><path d="M3 18Q68 -5 272 10 M9 27 Q119 3 264 21" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg></span></h1><p>Управление ИТ-проектами, внедрение ИИ и автоматизация</p></div>
+<main><div class="identity"><h1>Никита <span>Баринов<svg aria-hidden="true" viewBox="0 0 280 30" preserveAspectRatio="none"><path d="M3 18Q68 -5 272 10 M9 27 Q119 3 264 21" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg></span></h1><p><strong>Руководитель ИТ-проектов</strong><span>Автоматизация процессов и внедрение ИИ</span></p><div class="practice">Я разработал правила проверки материалов для корпоративного ИИ-ассистента, сравнил варианты и выбрал тот, который мы внедрили. Для коллег записал видеоинструкцию.</div></div>
 <article id="payout-lab"><div>
-<div class="info"><strong>01</strong>Интерактивный кейс<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2.5"/></svg>60–90 секунд</div>
-<h2>Payout Lab</h2><p>Стоит ли давать ИИ право блокировать возвраты? Я определил критерии приёмки и сравнил четыре схемы проверки на 60 вымышленных заявках.</p>
-<div class="links"><a class="primary" href="payout-lab/">Открыть демо<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a><a class="detail" href="payout-lab/#method">Моя роль<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a></div>
-</div><a class="cover" href="payout-lab/" aria-label="Открыть демо · Payout Lab"><img src="payout-lab/payout-ru.png" width="1200" height="630" alt=""></a></article>
+<div class="info"><strong>01</strong>Самостоятельный эксперимент<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2.5"/></svg>60–90 секунд</div>
+<h2>Проверка возвратов с ИИ</h2><p>Я сравнил четыре подхода на 60 вымышленных заявках. ИИ я бы поручил выделять вопросы клиента, а решение о выплате оставил за сотрудником.</p>
+<div class="links"><a class="primary" aria-label="Открыть демо · Проверка возвратов с ИИ" href="payout-lab/">Открыть демо<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17M13 5l7 7-7 7"/></svg><span class="cover"><img src="payout-lab/payout-ru.png" width="1200" height="630" alt=""></span></a><a class="detail" aria-label="Моя роль · Проверка возвратов с ИИ" href="payout-lab/#method">Моя роль<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a></div>
+</div></article>
 <article id="release-decision"><div>
-<div class="info"><strong>02</strong>Реальный проект<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2.5"/></svg>60–90 секунд</div>
-<h2>Release Decision</h2><p>Я руководил редизайном B2B-сайта и переходом на WordPress. Мы запустили сайт в два этапа. Основные разделы открыли в срок, а весь сайт — до мероприятия заказчика.</p>
-<div class="links"><a class="primary" href="release-decision/">Открыть кейс<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a><a class="detail" href="release-decision/#method">Моя роль<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a></div>
-</div><a class="cover" href="release-decision/" aria-label="Открыть кейс · Release Decision"><img src="release-decision/release-ru.png" width="1200" height="630" alt=""></a></article>
+<div class="info"><strong>02</strong>Проект для клиента<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2.5"/></svg>60–90 секунд</div>
+<h2>Перезапуск B2B-сайта</h2><p>Сервис аренды пауэрбанков хотел привлечь новых партнёров. Я руководил редизайном сайта и переходом на WordPress, координировал работу дизайнеров и разработчика. С заказчиком согласовал запуск в два этапа. Основные разделы вышли в срок, весь сайт — до мероприятия заказчика.</p>
+<div class="links"><a class="primary" aria-label="Открыть кейс · Перезапуск B2B-сайта" href="release-decision/">Открыть кейс<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17M13 5l7 7-7 7"/></svg><span class="cover"><img src="release-decision/release-ru.png" width="1200" height="630" alt=""></span></a><a class="detail" aria-label="Моя роль · Перезапуск B2B-сайта" href="release-decision/#method">Моя роль<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a></div>
+</div></article>
 <article id="crm-handoff"><div>
-<div class="info"><strong>03</strong>Реальный проект<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2.5"/></svg>60–90 секунд</div>
-<h2>CRM Handoff</h2><p>Два отдела передавали заявки по почте. Я настроил в CRM форму и правила назначения по территории. Форма стала основным каналом для заявок из других отделов.</p>
-<div class="links"><a class="primary" href="crm-handoff/">Открыть кейс<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a><a class="detail" href="crm-handoff/#method">Моя роль<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a></div>
-</div><a class="cover" href="crm-handoff/" aria-label="Открыть кейс · CRM Handoff"><img src="crm-handoff/crm-ru.png" width="1200" height="630" alt=""></a></article>
+<div class="info"><strong>03</strong>Внутренний проект<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2.5"/></svg>60–90 секунд</div>
+<h2>Передача заявок через CRM</h2><p>Два отдела передавали заявки по почте. Я предложил и настроил форму в действующей CRM. Система создавала сделку и назначала специалиста по территории. После запуска я подготовил инструкцию и передал процесс коллеге. Форма стала основным каналом для заявок из других отделов.</p>
+<div class="links"><a class="primary" aria-label="Открыть кейс · Передача заявок через CRM" href="crm-handoff/">Открыть кейс<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17M13 5l7 7-7 7"/></svg><span class="cover"><img src="crm-handoff/crm-ru.png" width="1200" height="630" alt=""></span></a><a class="detail" aria-label="Моя роль · Передача заявок через CRM" href="crm-handoff/#method">Моя роль<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a></div>
+</div></article>
 <section id="contact" aria-labelledby="contact-title" tabindex="-1"><h2 id="contact-title">Связаться со мной</h2><div class="channels"><a href="https://www.linkedin.com/in/nikita-barinov-pm/" target="_blank" rel="noopener noreferrer">LinkedIn<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a><a href="https://t.me/zatreide" target="_blank" rel="noopener noreferrer">Telegram<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a></div></section></main>
 <footer><span>© Никита Баринов</span><a href="https://github.com/nik132barinov" rel="noreferrer">GitHub<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a></footer>
 </body></html>
